@@ -14,7 +14,7 @@
 * **Día y hora**: lunes a las 7 p.m. hora Colombia.
 * **Duración**: 1 hora.
 * **Lugar**: reunión Slack.
-* **Asistencia obligatoria**: Todos los integrantes deben asistir con la cámara prendida.
+* **Asistencia obligatoria**: Todos los integrantes deben asistir con la cámara prendida en lo posible.
 
 ### Reglas
 * Todos los integrantes del equipo deben conectarse puntualmente a las reuniones semanales con la cámara prendida en lo posible. En caso de no poder asistir, deberán notificar con al menos una (1) hora de anticipación por los medios de comunicación establecidos en el equipo.
