@@ -1,0 +1,140 @@
+<a name="top"></a>
+# Historias de Usuario — MVP Vinilos (HU01–HU08)
+
+## Navegación
+- [HU01 — Consultar catálogo de álbumes](#hu01)
+- [HU02 — Consultar información detallada de un álbum](#hu02)
+- [HU03 — Consultar listado de artistas](#hu03)
+- [HU04 — Consultar información detallada de un artista](#hu04)
+- [HU05 — Consultar listado de coleccionistas](#hu05)
+- [HU06 — Consultar información detallada de coleccionista](#hu06)
+- [HU07 — Crear un álbum](#hu07)
+- [HU08 — Asociar tracks con un álbum](#hu08)
+
+---
+
+<a name="hu01"></a>
+## HU01 — Consultar catálogo de álbumes
+
+| **Campo** | **Detalle** |
+|------------|-------------|
+| **Descripción** | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan. |
+| **Criterios de aceptación** | - Dado que abro la sección “Álbumes”, cuando estoy en la aplicación, entonces veo una lista paginada con portada, título y artista.<br>- Dado que la lista se está cargando, cuando aún no llega la respuesta, entonces veo un estado de “cargando”.<br>- Dado que no hay resultados, cuando la API responde una lista vacía, entonces se muestra un estado que dice “sin resultados” con opción de reintentar.<br>- Dado que toco un álbum, cuando selecciono un ítem, entonces navego al detalle del álbum (HU02).<br>- Dado que no tengo conexión, cuando abro la sección, entonces veo un mensaje de error y una acción de reintentar.<br>- Dado que la respuesta de la API es grande, cuando hago scroll, entonces la lista debe paginarse sin bloqueos. |
+| **Definition of Done** | - PR con review aprobado.<br>- Compilación correcta y pruebas unitarias de repositorio.<br>- Manejo de estados: cargando, vacío, error, datos.<br>- Accesibilidad básica.<br>- Documentación cargada en la wiki |
+| **Puntos de historia** | 8 |
+| **Subtareas** |  |
+| **Diseño UI** |  |
+
+[↑ Volver al inicio](#top)
+
+---
+
+<a name="hu02"></a>
+## HU02 — Consultar información detallada de un álbum
+
+| **Campo** | **Detalle** |
+|------------|-------------|
+| **Descripción** | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él. |
+| **Criterios de aceptación** | - Dado un álbum válido, cuando abro su detalle, entonces veo portada, nombre, fecha de lanzamiento y género.<br>- Dado un álbum con tracks, cuando estoy en el detalle, entonces veo listado de tracks con nombre y duración.<br>- Dado un error de red, cuando la carga falla, entonces se muestra mensaje y acción de reintentar.<br>- Dado que giro el dispositivo, cuando cambia la orientación, entonces el estado de la pantalla (datos/scroll) se mantiene. |
+| **Definition of Done** | - PR con review; pruebas unitarias y smoke UI.<br>- Estados de carga/vacío/error implementados.<br>- Link al detalle (`albums/{id}`) registrado.<br>- Documentación cargada en la wiki. |
+| **Puntos de historia** | 5 |
+| **Subtareas** |  |
+| **Diseño UI** |  |
+
+[↑ Volver al inicio](#top)
+
+---
+
+<a name="hu03"></a>
+## HU03 — Consultar listado de artistas
+
+| **Campo** | **Detalle** |
+|------------|-------------|
+| **Descripción** | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan. |
+| **Criterios de aceptación** | - Dado que abro “Artistas” en la aplicación, entonces veo una lista paginada con foto y nombre de cada artista.<br>- Dado que escribo en el buscador, cuando ingreso texto, entonces la lista se filtra localmente.<br>- Dado que toco un artista, cuando selecciono un ítem, entonces navego al detalle del artista (HU04).<br>- Dado que no hay red o falla la API, cuando cargo la sección, entonces se muestra error con reintento.<br>- Dado que no hay resultados para el filtro, cuando aplico búsqueda, entonces se muestra estado “sin resultados”. |
+| **Definition of Done** | - PR con review; pruebas unitarias.<br>- Estados de carga/vacío/error y búsqueda.<br>- Accesibilidad básica.<br>- Documentación en la Wiki. |
+| **Puntos de historia** | 5 |
+| **Subtareas** |  |
+| **Diseño UI** |  |
+
+[↑ Volver al inicio](#top)
+
+---
+
+<a name="hu04"></a>
+## HU04 — Consultar información detallada de un artista
+
+| **Campo** | **Detalle** |
+|------------|-------------|
+| **Descripción** | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él. |
+| **Criterios de aceptación** | - Dado un artista válido, cuando abro su detalle, entonces veo foto, nombre y biografía/resumen (si existe).<br>- Dado el artista, cuando consulto su detalle, entonces veo sus álbumes asociados en una lista y puedo navegar a HU02.<br>- Dado datos opcionales, cuando un campo no está disponible, entonces se omite sin romper el diseño.<br>- Dado una falla, cuando ocurre error de red, entonces se muestra mensaje y opción reintentar. |
+| **Definition of Done** | - PR con review; pruebas unitarias.<br>- UI con secciones y navegación a HU02.<br>- Estados de carga/vacío/error.<br>- Documentación en la wiki. |
+| **Puntos de historia** | 5 |
+| **Subtareas** |  |
+| **Diseño UI** |  |
+
+[↑ Volver al inicio](#top)
+
+---
+
+<a name="hu05"></a>
+## HU05 — Consultar listado de coleccionistas
+
+| **Campo** | **Detalle** |
+|------------|-------------|
+| **Descripción** | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. |
+| **Criterios de aceptación** | - Dado que abro “Coleccionistas”, cuando hay conexión, entonces veo una lista (paginada) con nombre/alias y conteo de álbumes.<br>- Dado que toco un coleccionista, cuando selecciono un ítem, entonces navego a su detalle (HU06).<br>- Dado que no hay red, cuando intento cargar, entonces se muestra error con reintento.<br>- Dado que la lista está vacía, cuando la API responde sin elementos, entonces se muestra estado “sin resultados”. |
+| **Definition of Done** | - PR con review; pruebas unitarias.<br>- Manejo de estados y paginación fluida.<br>- Accesibilidad básica en ítems de lista.<br>- Documentación en la Wiki |
+| **Puntos de historia** | 5 |
+| **Subtareas** |  |
+| **Diseño UI** |  |
+
+[↑ Volver al inicio](#top)
+
+---
+
+<a name="hu06"></a>
+## HU06 — Consultar información detallada de coleccionista
+
+| **Campo** | **Detalle** |
+|------------|-------------|
+| **Descripción** | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. |
+| **Criterios de aceptación** | - Dado un coleccionista válido, cuando abro su detalle, entonces veo nombre/alias y, si aplica, su biografía o datos adicionales.<br>- Dado el detalle, cuando se muestran sus artistas favoritos y álbumes asociados, entonces puedo navegar a HU04/HU02 respectivamente.<br>- Dado datos opcionales, cuando un campo no existe, entonces no se muestra y el diseño permanece consistente.<br>- Dado un error, cuando falla la carga, entonces veo mensaje y reintento. |
+| **Definition of Done** | - PR con review; pruebas unitarias.<br>- Navegación hacia HU04/HU02.<br>- Estados de carga/vacío/error.<br>- Documentación en la Wiki. |
+| **Puntos de historia** | 5 |
+| **Subtareas** |  |
+| **Diseño UI** |  |
+
+[↑ Volver al inicio](#top)
+
+---
+
+<a name="hu07"></a>
+## HU07 — Crear un álbum
+
+| **Campo** | **Detalle** |
+|------------|-------------|
+| **Descripción** | Como coleccionista quiero agregar un álbum al listado para registrarlo en el catálogo. |
+| **Criterios de aceptación** | - Dado un formulario con campos obligatorios (título, fecha, género), cuando los diligencio correctamente, entonces el botón “Crear” se habilita.<br>- Dado que envío un formulario válido, cuando la API responde éxito, entonces se muestra confirmación y el nuevo álbum aparece en el catálogo (HU01) sin recargar por completo la lista.<br>- Dado un error en la API cuando envío el formulario, entonces se muestra mensaje de error y puedo reintentar.<br>- Dado campos inválidos, cuando intento enviar, entonces veo mensajes de validación específicos por campo. |
+| **Definition of Done** | - PR con review; validadores de campos y pruebas unitarias.<br>- Manejo de estados: enviando/éxito/error; actualización de HU01.<br>- Accesibilidad básica en formulario.<br>- Wiki con flujo y consideraciones de validación. |
+| **Puntos de historia** | 8 |
+| **Subtareas** |  |
+| **Diseño UI** |  |
+
+[↑ Volver al inicio](#top)
+
+---
+
+<a name="hu08"></a>
+## HU08 — Asociar tracks con un álbum
+
+| **Campo** | **Detalle** |
+|------------|-------------|
+| **Descripción** | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo. |
+| **Criterios de aceptación** | - Dado el detalle de un álbum (HU02), cuando toco “Agregar track”, entonces se abre un formulario con campos obligatorios (nombre, duración).<br>- Dado un formulario de track válido, cuando confirmo, entonces el track aparece en la lista del álbum.<br>- Dado que la operación está en curso, cuando el usuario intenta agregar de nuevo, entonces el botón se deshabilita para evitar duplicados.<br>- Dado un fallo de red o validación, cuando la API responde error, entonces se muestra mensaje y puedo reintentar.<br>- Dado múltiples adiciones, cuando agrego varios tracks secuencialmente, entonces el orden se mantiene y no se crean duplicados. |
+| **Definition of Done** | - PR con review; pruebas unitarias.<br>- Estados enviando/éxito/error y prevención de doble envío.<br>- Accesibilidad básica del formulario.<br>- Documentación en la Wiki. |
+| **Puntos de historia** | 8 |
+| **Subtareas** |  |
+| **Diseño UI** |  |
+
+[↑ Volver al inicio](#top)
