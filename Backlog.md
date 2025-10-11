@@ -70,7 +70,7 @@
 | **Criterios de aceptación** | - Dado un artista válido, cuando abro su detalle, entonces veo foto, nombre y biografía/resumen (si existe).<br>- Dado el artista, cuando consulto su detalle, entonces veo sus álbumes asociados en una lista y puedo navegar a HU02.<br>- Dado datos opcionales, cuando un campo no está disponible, entonces se omite sin romper el diseño.<br>- Dado una falla, cuando ocurre error de red, entonces se muestra mensaje y opción reintentar. |
 | **Definition of Done** | - PR con review; pruebas unitarias.<br>- UI con secciones y navegación a HU02.<br>- Estados de carga/vacío/error.<br>- Documentación en la wiki. |
 | **Puntos de historia** | 5 |
-| **Subtareas** |  |
+| **Subtareas** | BACK<br>-Crear DTO de salida para el detalle de artista<br>-Crear servicio para obtener el detalle de un artista pasando su id<br>-Implementar la llamada al endpoint correspondiente /artists/{id}<br>-Agregar validaciones para manejar campos opcionales o nulos<br>-Manejar y retornar errores de red o respuesta inválida<br>FRONT<br>-Crear el layout para artista_detail<br>-Conectar la UI con el servicio del detalle<br>-Implementar los mensajes de validaciones<br>PRUEBAS<br>-Crear pruebas de integración<br>-Crear pruebas unitarias|
 | **Diseño UI** |  |
 
 [↑ Volver al inicio](#top)
@@ -86,7 +86,7 @@
 | **Criterios de aceptación** | - Dado que abro “Coleccionistas”, cuando hay conexión, entonces veo una lista (paginada) con nombre/alias y conteo de álbumes.<br>- Dado que toco un coleccionista, cuando selecciono un ítem, entonces navego a su detalle (HU06).<br>- Dado que no hay red, cuando intento cargar, entonces se muestra error con reintento.<br>- Dado que la lista está vacía, cuando la API responde sin elementos, entonces se muestra estado “sin resultados”. |
 | **Definition of Done** | - PR con review; pruebas unitarias.<br>- Manejo de estados y paginación fluida.<br>- Accesibilidad básica en ítems de lista.<br>- Documentación en la Wiki |
 | **Puntos de historia** | 5 |
-| **Subtareas** |  |
+| **Subtareas** | BACK<br>-Crear DTO de salida<br>-Crear servicio para obtener la lista paginada de coleccionistas<br>-Configurar la integración con el endpoint /collectors<br>-Agregar validaciones para manejar campos opcionales o nulos<br>-Manejar y retornar errores de red o respuesta inválida<br>FRONT<br>-Crear el layout<br>-Mostrar en el layout información relevante de los coleccionistas<br>-Conectar la UI con el servicio del detalle<br>-Implementar los mensajes de validaciones<br>PRUEBAS<br>-Crear pruebas de integración<br>-Crear pruebas unitarias |
 | **Diseño UI** |  |
 
 [↑ Volver al inicio](#top)
@@ -102,7 +102,8 @@
 | **Criterios de aceptación** | - Dado un coleccionista válido, cuando abro su detalle, entonces veo nombre/alias y, si aplica, su biografía o datos adicionales.<br>- Dado el detalle, cuando se muestran sus artistas favoritos y álbumes asociados, entonces puedo navegar a HU04/HU02 respectivamente.<br>- Dado datos opcionales, cuando un campo no existe, entonces no se muestra y el diseño permanece consistente.<br>- Dado un error, cuando falla la carga, entonces veo mensaje y reintento. |
 | **Definition of Done** | - PR con review; pruebas unitarias.<br>- Navegación hacia HU04/HU02.<br>- Estados de carga/vacío/error.<br>- Documentación en la Wiki. |
 | **Puntos de historia** | 5 |
-| **Subtareas** |  |
+| **Subtareas** |  BACK<br>-Crear DTO de salida<br>-Crear servicio para obtener el detalle de un coleccionista pasando su id<br>-Integrar el servicio con el endpoint /collectors/{id}<br>-Agregar validaciones para manejar campos opcionales o nulos<br>-Manejar y retornar errores de red o respuesta inválida<br>FRONT<br>-Crear el layout<br>-Mostrar dentro del detalle del coleccionista información relevante<br>-Conectar la UI con el servicio del detalle<br>-Implementar los mensajes de validaciones<br>PRUEBAS<br>-Crear pruebas de integración<br>-Crear pruebas unitarias
+|
 | **Diseño UI** |  |
 
 [↑ Volver al inicio](#top)
@@ -118,7 +119,7 @@
 | **Criterios de aceptación** | - Dado un formulario con campos obligatorios (título, fecha, género), cuando los diligencio correctamente, entonces el botón “Crear” se habilita.<br>- Dado que envío un formulario válido, cuando la API responde éxito, entonces se muestra confirmación y el nuevo álbum aparece en el catálogo (HU01) sin recargar por completo la lista.<br>- Dado un error en la API cuando envío el formulario, entonces se muestra mensaje de error y puedo reintentar.<br>- Dado campos inválidos, cuando intento enviar, entonces veo mensajes de validación específicos por campo. |
 | **Definition of Done** | - PR con review; validadores de campos y pruebas unitarias.<br>- Manejo de estados: enviando/éxito/error; actualización de HU01.<br>- Accesibilidad básica en formulario.<br>- Wiki con flujo y consideraciones de validación. |
 | **Puntos de historia** | 8 |
-| **Subtareas** |  |
+| **Subtareas** | BACK<br>-Crear DTO de entrada y salida<br>-Crear servicio para crear un álbum<br>-Manejar respuestas exitosas y de error (códigos HTTP 201, 500)<br>-Integrar el servicio con el endpoint /album<br>-Agregar validaciones para manejar campos opcionales o nulos<br>-Manejar y retornar errores de red o respuesta inválida<br>-Asegurar que, tras crear un álbum, el endpoint devuelva el objeto completo del nuevo álbum<br>FRONT<br>-Crear el layout del formulario<br>-Conectar la UI con el servicio del detalle<br>-Implementar los mensajes de validaciones<br>-Deshabilitar el botón “Crear” hasta que los campos obligatorios sean válidos<br>PRUEBAS<br>-Crear pruebas de integración<br>-Crear pruebas unitarias |
 | **Diseño UI** |  |
 
 [↑ Volver al inicio](#top)
@@ -134,8 +135,8 @@
 | **Criterios de aceptación** | - Dado el detalle de un álbum (HU02), cuando toco “Agregar track”, entonces se abre un formulario con campos obligatorios (nombre, duración).<br>- Dado un formulario de track válido, cuando confirmo, entonces el track aparece en la lista del álbum.<br>- Dado que la operación está en curso, cuando el usuario intenta agregar de nuevo, entonces el botón se deshabilita para evitar duplicados.<br>- Dado un fallo de red o validación, cuando la API responde error, entonces se muestra mensaje y puedo reintentar.<br>- Dado múltiples adiciones, cuando agrego varios tracks secuencialmente, entonces el orden se mantiene y no se crean duplicados. |
 | **Definition of Done** | - PR con review; pruebas unitarias.<br>- Estados enviando/éxito/error y prevención de doble envío.<br>- Accesibilidad básica del formulario.<br>- Documentación en la Wiki. |
 | **Puntos de historia** | 8 |
-| **Subtareas** |  |
-
+| **Subtareas** |BACK<br>-Crear DTO de entrada y salida<br>-Crear servicio para agregar tracks a un album<br>-Manejar respuestas exitosas y de error (códigos HTTP 201, 500)<br>-Integrar el servicio con el endpoint /albums/{id}/tracks<br>-Agregar validaciones para manejar campos opcionales o nulos
+-Manejar y retornar errores de red o respuesta inválida<br>-Implementar control de duplicados en el backend (por nombre o ID) para evitar inserciones repetidas<br>FRONT<br>-Crear el layout del formulario<br>-Conectar la UI con el servicio del detalle<br>-Implementar los mensajes de validaciones<br>-Deshabilitar el botón “Crear” hasta que los campos obligatorios sean válidos<br>PRUEBAS<br>-Crear pruebas de integración<br>-Crear pruebas unitarias|
 | **Diseño UI** |  |
 
 [↑ Volver al inicio](#top)
