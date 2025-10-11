@@ -23,18 +23,18 @@
 | **Definition of Done** | - PR con review aprobado.<br>- Compilación correcta y pruebas unitarias de repositorio.<br>- Manejo de estados: cargando, vacío, error, datos.<br>- Accesibilidad básica.<br>- Documentación cargada en la wiki |
 | **Puntos de historia** | 8 |
 | **Subtareas** |  
-* BACK
+BACK
 -Definir los modelos de datos: Album, artist, AlbumDetail,Track
 -Crear entidades
 -Crear DTO salidas
 -Crear servicio para obtener todos los álbumes
 -Crear validaciones 
-* FRONT
+FRONT
 -Crear el layout para la lista de álbumes
 -Conectar la UI con los service
 -Diseñar el item de la lista mostrando portada, título y artista.
 -Implementar el estado de “sin resultados” con texto “Sin resultados” y botón “Reintentar”.
-* PRUEBAS
+PRUEBAS
 -Crear pruebas unitarias
 -Crear pruebas de integración|
 | **Diseño UI** |  |
