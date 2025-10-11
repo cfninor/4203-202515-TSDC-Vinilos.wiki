@@ -36,8 +36,7 @@
 -Implementar el estado de “sin resultados” con texto “Sin resultados” y botón “Reintentar”.
 * PRUEBAS
 -Crear pruebas unitarias
--Crear pruebas de integración
-|
+-Crear pruebas de integración|
 | **Diseño UI** |  |
 
 [↑ Volver al inicio](#top)
