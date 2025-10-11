@@ -23,6 +23,21 @@
 | **Definition of Done** | - PR con review aprobado.<br>- Compilación correcta y pruebas unitarias de repositorio.<br>- Manejo de estados: cargando, vacío, error, datos.<br>- Accesibilidad básica.<br>- Documentación cargada en la wiki |
 | **Puntos de historia** | 8 |
 | **Subtareas** |  |
+* BACK
+-Definir los modelos de datos: Album, artist, AlbumDetail,Track
+-Crear entidades
+-Crear DTO salidas
+-Crear servicio para obtener todos los álbumes
+-Crear validaciones 
+* FRONT
+-Crear el layout para la lista de álbumes
+-Conectar la UI con los service
+-Diseñar el item de la lista mostrando portada, título y artista.
+-Implementar el estado de “sin resultados” con texto “Sin resultados” y botón “Reintentar”.
+* PRUEBAS
+-Crear pruebas unitarias
+-Crear pruebas de integración
+
 | **Diseño UI** |  |
 
 [↑ Volver al inicio](#top)
@@ -39,6 +54,18 @@
 | **Definition of Done** | - PR con review; pruebas unitarias y smoke UI.<br>- Estados de carga/vacío/error implementados.<br>- Link al detalle (`albums/{id}`) registrado.<br>- Documentación cargada en la wiki. |
 | **Puntos de historia** | 5 |
 | **Subtareas** |  |
+* BACK
+-Crear DTO salidas
+-Crear servicio para obtener el detalle de un álbum pasando el id
+-Crear Validaciones
+* FRONT
+-Crear el layout para el detalle del álbum
+-Conectar la UI con los service
+-Implementar el estado de sin datos (en caso de que el álbum no tenga información detallada o tracks).
+* PRUEBAS
+-Crear pruebas unitarias
+-Crear pruebas de integración
+
 | **Diseño UI** |  |
 
 [↑ Volver al inicio](#top)
@@ -55,6 +82,19 @@
 | **Definition of Done** | - PR con review; pruebas unitarias.<br>- Estados de carga/vacío/error y búsqueda.<br>- Accesibilidad básica.<br>- Documentación en la Wiki. |
 | **Puntos de historia** | 5 |
 | **Subtareas** |  |
+* BACK
+-Crear DTO de salida
+-Crear servicio para obtener listado de artistas
+-Crear Validaciones
+* FRONT
+-Crear el layout para el listado de artistas
+-Conectar la UI con los service
+-Cada item del listado debe tener foto y nombre
+* PRUEBAS
+-Crear pruebas unitarias
+-Crear pruebas de integración
+
+
 | **Diseño UI** |  |
 
 [↑ Volver al inicio](#top)
@@ -135,6 +175,7 @@
 | **Definition of Done** | - PR con review; pruebas unitarias.<br>- Estados enviando/éxito/error y prevención de doble envío.<br>- Accesibilidad básica del formulario.<br>- Documentación en la Wiki. |
 | **Puntos de historia** | 8 |
 | **Subtareas** |  |
+
 | **Diseño UI** |  |
 
 [↑ Volver al inicio](#top)
