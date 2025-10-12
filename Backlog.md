@@ -25,6 +25,17 @@
 | **Subtareas** |  BACK <br> -Definir los modelos de datos: Album, artist, AlbumDetail,Track<br>-Crear entidades<br>-Crear DTO de salidas<br>-Crear servicio para obtener todos los álbumes<br>-Crear validaciones <br> FRONT<br>-Crear el layout para la lista de álbumes<br>-Conectar la UI con los service<br>-Diseñar el item de la lista mostrando portada, título y artista.<br>-Implementar el estado de “sin resultados” con texto “Sin resultados” y botón “Reintentar”.<br>PRUEBAS<br>-Crear pruebas unitarias<br>-Crear pruebas de integración|
 | **Diseño UI** | <img width="228" height="692" alt="image" src="https://github.com/user-attachments/assets/2fcf0950-36ce-412a-b659-b0acaf9a4b0f" /> |
 
+### Revisión
+| Criterio      | Comentario       | Realizado por |
+|---------------|------------------|---------------|
+| Completo      | La historia de usuario esta completa, tiene un alcance acotado y se observan las funcionalides necesarias para que un usuario visitante pueda navegar y visualizar los álbumes cargados en el sistema. Se contemplan diferentes escenarios (cargando, vacío, error y con datos) | @cfninor      |
+| Consistente   | La historia es consistente, no se presentan contradicciones entre los criterios de aceptación, el DoD y las subtareas.| @cfninor      |
+| Negociable    | La historia de usuario es negociable, permite ajustes en el UI. | @cfninor      |
+| Valiosa       | La historia de usuario es valiosa, ya que brinda a los usuarios la posibilidad de explorar los álbumes, mejorando la experiencia de descubrimiento dentro de la aplicación. | @cfninor      |
+| Estimable     | La historia de usuario se puede estimar, los criterios de aceptación y subtareas son claros. | @cfninor      |
+| Pequeña       | La historia de usuario tiene un tamaño adecuado, ya que las subtareas pueden completarse en un máximo de 2 días por persona, manteniendo la implementación acotada entre las diferentes capas (back, front) | @cfninor      |
+| Comprobable   | La historia de usuario es comprobable, cuenta con suficientes criterios de aceptación para que pueda ser verificada. | @cfninor      |
+
 [↑ Volver al inicio](#top)
 
 ---
