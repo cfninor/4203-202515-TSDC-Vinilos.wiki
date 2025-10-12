@@ -106,6 +106,17 @@
 | **Subtareas** | BACK<br>-Crear DTO de salida para el detalle de artista<br>-Crear servicio para obtener el detalle de un artista pasando su id<br>-Implementar la llamada al endpoint correspondiente /artists/{id}<br>-Agregar validaciones para manejar campos opcionales o nulos<br>-Manejar y retornar errores de red o respuesta inválida<br>FRONT<br>-Crear el layout para artista_detail<br>-Conectar la UI con el servicio del detalle<br>-Implementar los mensajes de validaciones<br>PRUEBAS<br>-Crear pruebas de integración<br>-Crear pruebas unitarias|
 | **Diseño UI** | <img width="228" height="784" alt="image" src="https://github.com/user-attachments/assets/a3a044cb-4305-4a59-849e-80037221c9e6" /> |
 
+### Revisión
+| Criterio      | Comentario       | Realizado por |
+|---------------|------------------|---------------|
+| Completo      | La historia de usuario esta completa, abarca la funcionalidad completa de la visualización de la indormación del artista, incluyendo su foto, su nombre y biografía (si existe), además de sus álbumes. También tiene en cuenta el manejo de errores y las validaciones para datos opcionales o nulos. | @cfninor      |
+| Consistente   | La historia es no consistente, no queda muy claro lo que se visualiza en el diseño UI en relación a los números mostrados al lado del nombre del artista y abajo frente a una estrella. | @cfninor      |
+| Negociable    | La historia de usuario es negociable, permite ajustes en el UI, como la presentación del listado de los álbumes. | @cfninor      |
+| Valiosa       | La historia de usuario es valiosa, ya que facilita al usuario poder explorar los diferentes álbumes del artista y poder seleccionarlos, aportando valor a la experiencia de descubrimiento dentro de la aplicación. | @cfninor      |
+| Estimable     | La historia de usuario se puede estimar, los criterios de aceptación y subtareas son claros. | @cfninor      |
+| Pequeña       | La historia de usuario tiene un tamaño adecuado, ya que las subtareas pueden completarse en un máximo de 2 días por persona, manteniendo la implementación acotada entre las diferentes capas (back, front) | @cfninor      |
+| Comprobable   | La historia de usuario es comprobable, cuenta con suficientes criterios de aceptación para que pueda ser verificada. | @cfninor      |
+
 [↑ Volver al inicio](#top)
 
 ---
