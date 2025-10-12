@@ -23,7 +23,7 @@
 | **Definition of Done** | - PR con review aprobado.<br>- Compilación correcta y pruebas unitarias de repositorio.<br>- Manejo de estados: cargando, vacío, error, datos.<br>- Accesibilidad básica.<br>- Documentación cargada en la wiki |
 | **Puntos de historia** | 8 |
 | **Subtareas** |  BACK <br> -Definir los modelos de datos: Album, artist, AlbumDetail,Track<br>-Crear entidades<br>-Crear DTO de salidas<br>-Crear servicio para obtener todos los álbumes<br>-Crear validaciones <br> FRONT<br>-Crear el layout para la lista de álbumes<br>-Conectar la UI con los service<br>-Diseñar el item de la lista mostrando portada, título y artista.<br>-Implementar el estado de “sin resultados” con texto “Sin resultados” y botón “Reintentar”.<br>PRUEBAS<br>-Crear pruebas unitarias<br>-Crear pruebas de integración|
-| **Diseño UI** | <img width="232" height="41" alt="image" src="https://github.com/user-attachments/assets/ed56fd13-3747-4f64-a7e2-408e25c4def1" /> |
+| **Diseño UI** | <img width="228" height="692" alt="image" src="https://github.com/user-attachments/assets/2fcf0950-36ce-412a-b659-b0acaf9a4b0f" /> |
 
 [↑ Volver al inicio](#top)
 
