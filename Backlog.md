@@ -23,7 +23,7 @@
 | **Definition of Done** | - PR con review aprobado.<br>- Compilación correcta y pruebas unitarias de repositorio.<br>- Manejo de estados: cargando, vacío, error, datos.<br>- Accesibilidad básica.<br>- Documentación cargada en la wiki |
 | **Puntos de historia** | 8 |
 | **Subtareas** |  BACK <br> -Definir los modelos de datos: Album, artist, AlbumDetail,Track<br>-Crear entidades<br>-Crear DTO de salidas<br>-Crear servicio para obtener todos los álbumes<br>-Crear validaciones <br> FRONT<br>-Crear el layout para la lista de álbumes<br>-Conectar la UI con los service<br>-Diseñar el item de la lista mostrando portada, título y artista.<br>-Implementar el estado de “sin resultados” con texto “Sin resultados” y botón “Reintentar”.<br>PRUEBAS<br>-Crear pruebas unitarias<br>-Crear pruebas de integración|
-| **Diseño UI** |  |
+| **Diseño UI** | <img width="232" height="41" alt="image" src="https://github.com/user-attachments/assets/ed56fd13-3747-4f64-a7e2-408e25c4def1" /> |
 
 [↑ Volver al inicio](#top)
 
@@ -39,7 +39,7 @@
 | **Definition of Done** | - PR con review; pruebas unitarias y smoke UI.<br>- Estados de carga/vacío/error implementados.<br>- Link al detalle (`albums/{id}`) registrado.<br>- Documentación cargada en la wiki. |
 | **Puntos de historia** | 5 |
 | **Subtareas** |  BACK<br>-Crear DTO salidas<br>-Crear servicio para obtener el detalle de un álbum pasando el id<br>-Crear Validaciones<br>FRONT<br>-Crear el layout para el detalle del álbum<br>-Conectar la UI con los service<br>-Implementar el estado de sin datos (en caso de que el álbum no tenga información detallada o tracks).<br> PRUEBAS<br>-Crear pruebas unitarias<br>-Crear pruebas de integración|
-| **Diseño UI** |  |
+| **Diseño UI** | <img width="231" height="854" alt="image" src="https://github.com/user-attachments/assets/0685e355-e1b7-4f13-84bb-fe6f23dd3e2b" /> |
 
 [↑ Volver al inicio](#top)
 
@@ -55,7 +55,7 @@
 | **Definition of Done** | - PR con review; pruebas unitarias.<br>- Estados de carga/vacío/error y búsqueda.<br>- Accesibilidad básica.<br>- Documentación en la Wiki. |
 | **Puntos de historia** | 5 |
 | **Subtareas** |  BACK<br>-Crear DTO de salida<br>-Crear servicio para obtener listado de artistas<br>-Crear Validaciones<br> FRONT<br>-Crear el layout para el listado de artistas<br>-Conectar la UI con los service<br>-Cada item del listado debe tener foto y nombre<br> PRUEBAS<br>-Crear pruebas unitarias<br>-Crear pruebas de integración|
-| **Diseño UI** |  |
+| **Diseño UI** | <img width="228" height="692" alt="image" src="https://github.com/user-attachments/assets/0e9360f2-33f7-449c-84ff-a7163e2371ad" /> |
 
 [↑ Volver al inicio](#top)
 
@@ -71,7 +71,7 @@
 | **Definition of Done** | - PR con review; pruebas unitarias.<br>- UI con secciones y navegación a HU02.<br>- Estados de carga/vacío/error.<br>- Documentación en la wiki. |
 | **Puntos de historia** | 5 |
 | **Subtareas** | BACK<br>-Crear DTO de salida para el detalle de artista<br>-Crear servicio para obtener el detalle de un artista pasando su id<br>-Implementar la llamada al endpoint correspondiente /artists/{id}<br>-Agregar validaciones para manejar campos opcionales o nulos<br>-Manejar y retornar errores de red o respuesta inválida<br>FRONT<br>-Crear el layout para artista_detail<br>-Conectar la UI con el servicio del detalle<br>-Implementar los mensajes de validaciones<br>PRUEBAS<br>-Crear pruebas de integración<br>-Crear pruebas unitarias|
-| **Diseño UI** |  |
+| **Diseño UI** | <img width="228" height="784" alt="image" src="https://github.com/user-attachments/assets/a3a044cb-4305-4a59-849e-80037221c9e6" /> |
 
 [↑ Volver al inicio](#top)
 
@@ -87,7 +87,7 @@
 | **Definition of Done** | - PR con review; pruebas unitarias.<br>- Manejo de estados y paginación fluida.<br>- Accesibilidad básica en ítems de lista.<br>- Documentación en la Wiki |
 | **Puntos de historia** | 5 |
 | **Subtareas** | BACK<br>-Crear DTO de salida<br>-Crear servicio para obtener la lista paginada de coleccionistas<br>-Configurar la integración con el endpoint /collectors<br>-Agregar validaciones para manejar campos opcionales o nulos<br>-Manejar y retornar errores de red o respuesta inválida<br>FRONT<br>-Crear el layout<br>-Mostrar en el layout información relevante de los coleccionistas<br>-Conectar la UI con el servicio del detalle<br>-Implementar los mensajes de validaciones<br>PRUEBAS<br>-Crear pruebas de integración<br>-Crear pruebas unitarias |
-| **Diseño UI** |  |
+| **Diseño UI** | <img width="227" height="665" alt="image" src="https://github.com/user-attachments/assets/954ec85d-777a-4a03-9deb-6f3489edc6bd" /> |
 
 [↑ Volver al inicio](#top)
 
@@ -103,7 +103,7 @@
 | **Definition of Done** | - PR con review; pruebas unitarias.<br>- Navegación hacia HU04/HU02.<br>- Estados de carga/vacío/error.<br>- Documentación en la Wiki. |
 | **Puntos de historia** | 5 |
 | **Subtareas** |  BACK<br>-Crear DTO de salida<br>-Crear servicio para obtener el detalle de un coleccionista pasando su id<br>-Integrar el servicio con el endpoint /collectors/{id}<br>-Agregar validaciones para manejar campos opcionales o nulos<br>-Manejar y retornar errores de red o respuesta inválida<br>FRONT<br>-Crear el layout<br>-Mostrar dentro del detalle del coleccionista información relevante<br>-Conectar la UI con el servicio del detalle<br>-Implementar los mensajes de validaciones<br>PRUEBAS<br>-Crear pruebas de integración<br>-Crear pruebas unitarias|
-| **Diseño UI** |  |
+| **Diseño UI** | <img width="228" height="491" alt="image" src="https://github.com/user-attachments/assets/b2e99f65-dd7e-4873-9d48-ef16d2aff7b0" /> |
 
 [↑ Volver al inicio](#top)
 
@@ -119,7 +119,8 @@
 | **Definition of Done** | - PR con review; validadores de campos y pruebas unitarias.<br>- Manejo de estados: enviando/éxito/error; actualización de HU01.<br>- Accesibilidad básica en formulario.<br>- Wiki con flujo y consideraciones de validación. |
 | **Puntos de historia** | 8 |
 | **Subtareas** | BACK<br>-Crear DTO de entrada y salida<br>-Crear servicio para crear un álbum<br>-Manejar respuestas exitosas y de error (códigos HTTP 201, 500)<br>-Integrar el servicio con el endpoint /album<br>-Agregar validaciones para manejar campos opcionales o nulos<br>-Manejar y retornar errores de red o respuesta inválida<br>-Asegurar que, tras crear un álbum, el endpoint devuelva el objeto completo del nuevo álbum<br>FRONT<br>-Crear el layout del formulario<br>-Conectar la UI con el servicio del detalle<br>-Implementar los mensajes de validaciones<br>-Deshabilitar el botón “Crear” hasta que los campos obligatorios sean válidos<br>PRUEBAS<br>-Crear pruebas de integración<br>-Crear pruebas unitarias |
-| **Diseño UI** |  |
+| **Diseño UI** | <img width="228" height="493" alt="image" src="https://github.com/user-attachments/assets/b49b1c1e-5143-4801-986a-70cc312f5693" />
+ |
 
 [↑ Volver al inicio](#top)
 
@@ -135,6 +136,7 @@
 | **Definition of Done** | - PR con review; pruebas unitarias.<br>- Estados enviando/éxito/error y prevención de doble envío.<br>- Accesibilidad básica del formulario.<br>- Documentación en la Wiki. |
 | **Puntos de historia** | 8 |
 | **Subtareas** |BACK<br>-Crear DTO de entrada y salida<br>-Crear servicio para agregar tracks a un album<br>-Manejar respuestas exitosas y de error (códigos HTTP 201, 500)<br>-Integrar el servicio con el endpoint /albums/{id}/tracks<br>-Agregar validaciones para manejar campos opcionales o nulos<br>-Manejar y retornar errores de red o respuesta inválida<br>-Implementar control de duplicados en el backend (por nombre o ID) para evitar inserciones repetidas<br>FRONT<br>-Crear el layout del formulario<br>-Conectar la UI con el servicio del detalle<br>-Implementar los mensajes de validaciones<br>-Deshabilitar el botón “Crear” hasta que los campos obligatorios sean válidos<br>PRUEBAS<br>-Crear pruebas de integración<br>-Crear pruebas unitarias|
-| **Diseño UI** |  |
+| **Diseño UI** | <img width="226" height="516" alt="image" src="https://github.com/user-attachments/assets/cf670ed9-609d-4692-99d6-f4292d617c8a" />
+ |
 
 [↑ Volver al inicio](#top)
