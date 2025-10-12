@@ -212,7 +212,17 @@
 | **Definition of Done** | - PR con review; pruebas unitarias.<br>- Estados enviando/éxito/error y prevención de doble envío.<br>- Accesibilidad básica del formulario.<br>- Documentación en la Wiki. |
 | **Puntos de historia** | 8 |
 | **Subtareas** |BACK<br>-Crear DTO de entrada y salida<br>-Crear servicio para agregar tracks a un album<br>-Manejar respuestas exitosas y de error (códigos HTTP 201, 500)<br>-Integrar el servicio con el endpoint /albums/{id}/tracks<br>-Agregar validaciones para manejar campos opcionales o nulos<br>-Manejar y retornar errores de red o respuesta inválida<br>-Implementar control de duplicados en el backend (por nombre o ID) para evitar inserciones repetidas<br>FRONT<br>-Crear el layout del formulario<br>-Conectar la UI con el servicio del detalle<br>-Implementar los mensajes de validaciones<br>-Deshabilitar el botón “Crear” hasta que los campos obligatorios sean válidos<br>PRUEBAS<br>-Crear pruebas de integración<br>-Crear pruebas unitarias|
-| **Diseño UI** | <img width="226" height="516" alt="image" src="https://github.com/user-attachments/assets/cf670ed9-609d-4692-99d6-f4292d617c8a" />
- |
+| **Diseño UI** | <img width="226" height="516" alt="image" src="https://github.com/user-attachments/assets/cf670ed9-609d-4692-99d6-f4292d617c8a" /> |
+
+### Revisión
+| Criterio      | Comentario       | Realizado por |
+|---------------|------------------|---------------|
+| Completo      | La historia de usuario esta completa, tiene un alcance acotado y se observan las funcionalidades necesarias para la creación de un nuevo track dentro de un álbum, contemplando el diligenciamiento del formulario hasta la validación de los campos. | @cfninor      |
+| Consistente   | La historia no es consistente, ya que en el criterio de aceptación se indica que se está ubicado dentro del detalle de un álbum y en el diseño UI se está solicitando el nombre del álbum. | @cfninor      |
+| Negociable    | La historia de usuario es negociable, permite ajustes en el UI ajustado el diseño del formulario y mensajes de validación sin alterar el objetivo de registrar un nuevo álbum en el catálogo, así como es poner el nombre del artista en la canción también. | @cfninor      |
+| Valiosa       | La historia de usuario es valiosa, ya que permite al coleccionista agregar nuevo track al álbum de manera controlada y validada, enriqueciendo el catálogo de la aplicación.  | @cfninor      |
+| Estimable     | La historia de usuario se puede estimar, los criterios de aceptación y subtareas son claros. | @cfninor      |
+| Pequeña       | La historia de usuario tiene un tamaño adecuado, ya que las subtareas pueden completarse en un máximo de 2 días por persona, manteniendo la implementación acotada entre las diferentes capas (back, front) | @cfninor      |
+| Comprobable   | La historia de usuario es comprobable, cuenta con suficientes criterios de aceptación para que pueda ser verificada. | @cfninor      |
 
 [↑ Volver al inicio](#top)
