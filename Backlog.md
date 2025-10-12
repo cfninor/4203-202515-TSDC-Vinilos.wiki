@@ -50,7 +50,7 @@
 | **Definition of Done** | - PR con review; pruebas unitarias y smoke UI.<br>- Estados de carga/vacío/error implementados.<br>- Link al detalle (`albums/{id}`) registrado.<br>- Documentación cargada en la wiki. |
 | **Puntos de historia** | 5 |
 | **Subtareas** |  BACK<br>-Crear DTO salidas<br>-Crear servicio para obtener el detalle de un álbum pasando el id<br>-Crear Validaciones<br>FRONT<br>-Crear el layout para el detalle del álbum<br>-Conectar la UI con los service<br>-Implementar el estado de sin datos (en caso de que el álbum no tenga información detallada o tracks).<br> PRUEBAS<br>-Crear pruebas unitarias<br>-Crear pruebas de integración|
-| **Diseño UI** | <img width="231" height="854" alt="image" src="https://github.com/user-attachments/assets/0685e355-e1b7-4f13-84bb-fe6f23dd3e2b" /> |
+| **Diseño UI** | <img width="221" height="818" alt="image" src="https://github.com/user-attachments/assets/ccc73f3b-1872-4318-9b1d-69ea27d1de5f" /> |
 
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
@@ -104,7 +104,7 @@
 | **Definition of Done** | - PR con review; pruebas unitarias.<br>- UI con secciones y navegación a HU02.<br>- Estados de carga/vacío/error.<br>- Documentación en la wiki. |
 | **Puntos de historia** | 5 |
 | **Subtareas** | BACK<br>-Crear DTO de salida para el detalle de artista<br>-Crear servicio para obtener el detalle de un artista pasando su id<br>-Implementar la llamada al endpoint correspondiente /artists/{id}<br>-Agregar validaciones para manejar campos opcionales o nulos<br>-Manejar y retornar errores de red o respuesta inválida<br>FRONT<br>-Crear el layout para artista_detail<br>-Conectar la UI con el servicio del detalle<br>-Implementar los mensajes de validaciones<br>PRUEBAS<br>-Crear pruebas de integración<br>-Crear pruebas unitarias|
-| **Diseño UI** | <img width="228" height="784" alt="image" src="https://github.com/user-attachments/assets/a3a044cb-4305-4a59-849e-80037221c9e6" /> |
+| **Diseño UI** | <img width="215" height="750" alt="image" src="https://github.com/user-attachments/assets/25004463-4aea-496a-8af0-484ee44df576" /> |
 
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
@@ -212,7 +212,7 @@
 | **Definition of Done** | - PR con review; pruebas unitarias.<br>- Estados enviando/éxito/error y prevención de doble envío.<br>- Accesibilidad básica del formulario.<br>- Documentación en la Wiki. |
 | **Puntos de historia** | 8 |
 | **Subtareas** |BACK<br>-Crear DTO de entrada y salida<br>-Crear servicio para agregar tracks a un album<br>-Manejar respuestas exitosas y de error (códigos HTTP 201, 500)<br>-Integrar el servicio con el endpoint /albums/{id}/tracks<br>-Agregar validaciones para manejar campos opcionales o nulos<br>-Manejar y retornar errores de red o respuesta inválida<br>-Implementar control de duplicados en el backend (por nombre o ID) para evitar inserciones repetidas<br>FRONT<br>-Crear el layout del formulario<br>-Conectar la UI con el servicio del detalle<br>-Implementar los mensajes de validaciones<br>-Deshabilitar el botón “Crear” hasta que los campos obligatorios sean válidos<br>PRUEBAS<br>-Crear pruebas de integración<br>-Crear pruebas unitarias|
-| **Diseño UI** | <img width="226" height="516" alt="image" src="https://github.com/user-attachments/assets/cf670ed9-609d-4692-99d6-f4292d617c8a" /> |
+| **Diseño UI** | <img width="214" height="494" alt="image" src="https://github.com/user-attachments/assets/0a7b4c95-8326-42e3-96a5-1bda9f8b904b" /> |
 
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
