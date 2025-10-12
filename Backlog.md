@@ -55,7 +55,7 @@
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
 |---------------|------------------|---------------|
-| Completo      | La historia de usuario esta completa, tiene un alcance acotado y se observan las funcionalides necesarias para que un usuario visitante pueda visualizar el detalle del álbum con portada, nombre, fecha, género y listado de tracks, dando detalle de la orientación del dispositivo y estados de carga. | @cfninor      |
+| Completo      | La historia de usuario esta completa, tiene un alcance acotado y se observan las funcionalidades necesarias para que un usuario visitante pueda visualizar el detalle del álbum con portada, nombre, fecha, género y listado de tracks, dando detalle de la orientación del dispositivo y estados de carga. | @cfninor      |
 | Consistente   | La historia no es consistente, se presenta diferencia con el diseño UI y los criterios de aceptación ya que no se visualiza la fecha de lanzamiento ni el género del álbum. Tampoco en el detalle, en el listado de los tracks muestra la duración. | @cfninor      |
 | Negociable    | La historia de usuario es negociable, permite ajustes en el UI. | @cfninor      |
 | Valiosa       | La historia de usuario es valiosa, ya que brinda a los usuarios la posibilidad de explorar los tracks del álbum, mejorando la experiencia de descubrimiento dentro de la aplicación. | @cfninor      |
@@ -136,7 +136,7 @@
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
 |---------------|------------------|---------------|
-| Completo      | La historia de usuario esta completa, tiene un alcance acotado y se observan las funcionalides necesarias para listar coleccionistas, visualización de nombre y alias y navegación hacia el detalle. | @cfninor      |
+| Completo      | La historia de usuario esta completa, tiene un alcance acotado y se observan las funcionalidades necesarias para listar coleccionistas, visualización de nombre y alias y navegación hacia el detalle. | @cfninor      |
 | Consistente   | La historia es consistente, no se presentan contradicciones entre los criterios de aceptación, el DoD y las subtareas.| @cfninor      |
 | Negociable    | La historia de usuario es negociable, permite ajustes en el UI, visual o el tipo de información mostrada sin alterar el objetivo de listar y seleccionar coleccionistas. | @cfninor      |
 | Valiosa       | La historia de usuario es valiosa, ya que permite al usuario explorar y seleccionar coleccionistas de interés, mejorando la exploración dentro de la aplicación. | @cfninor      |
@@ -163,7 +163,7 @@
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
 |---------------|------------------|---------------|
-| Completo      | La historia de usuario esta completa, tiene un alcance acotado y se observan las funcionalides necesarias para ver el detalle de un coleccionista, viendo su nombre o alias y más detalle si tiene. Se puede visualizar también el listado de artisitas y álbumes favoritos. | @cfninor      |
+| Completo      | La historia de usuario esta completa, tiene un alcance acotado y se observan las funcionalidades necesarias para ver el detalle de un coleccionista, viendo su nombre o alias y más detalle si tiene. Se puede visualizar también el listado de artisitas y álbumes favoritos. | @cfninor      |
 | Consistente   | La historia es consistente, no se presentan contradicciones entre los criterios de aceptación, el DoD y las subtareas.| @cfninor      |
 | Negociable    | La historia de usuario es negociable, permite ajustes en el UI, visual o el tipo de información mostrada sin alterar el objetivo de ver el detalle de información de un coleccionista seleccionado, junto con sus artistas y álbumes favoritos. | @cfninor      |
 | Valiosa       | La historia de usuario es valiosa, ya que permite al usuario explorar y seleccionar un artista o álbum de interés, mejorando la exploración dentro de la aplicación. | @cfninor      |
