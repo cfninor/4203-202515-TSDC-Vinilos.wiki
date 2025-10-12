@@ -28,7 +28,7 @@
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
 |---------------|------------------|---------------|
-| Completo      | La historia de usuario esta completa, tiene un alcance acotado y se observan las funcionalides necesarias para que un usuario visitante pueda navegar y visualizar los álbumes cargados en el sistema. Se contemplan diferentes escenarios (cargando, vacío, error y con datos) | @cfninor      |
+| Completo      | La historia de usuario esta completa, tiene un alcance acotado y se observan las funcionalidades necesarias para que un usuario visitante pueda navegar y visualizar los álbumes cargados en el sistema. Se contemplan diferentes escenarios (cargando, vacío, error y con datos) | @cfninor      |
 | Consistente   | La historia es consistente, no se presentan contradicciones entre los criterios de aceptación, el DoD y las subtareas.| @cfninor      |
 | Negociable    | La historia de usuario es negociable, permite ajustes en el UI. | @cfninor      |
 | Valiosa       | La historia de usuario es valiosa, ya que brinda a los usuarios la posibilidad de explorar los álbumes, mejorando la experiencia de descubrimiento dentro de la aplicación. | @cfninor      |
@@ -185,8 +185,18 @@
 | **Definition of Done** | - PR con review; validadores de campos y pruebas unitarias.<br>- Manejo de estados: enviando/éxito/error; actualización de HU01.<br>- Accesibilidad básica en formulario.<br>- Wiki con flujo y consideraciones de validación. |
 | **Puntos de historia** | 8 |
 | **Subtareas** | BACK<br>-Crear DTO de entrada y salida<br>-Crear servicio para crear un álbum<br>-Manejar respuestas exitosas y de error (códigos HTTP 201, 500)<br>-Integrar el servicio con el endpoint /album<br>-Agregar validaciones para manejar campos opcionales o nulos<br>-Manejar y retornar errores de red o respuesta inválida<br>-Asegurar que, tras crear un álbum, el endpoint devuelva el objeto completo del nuevo álbum<br>FRONT<br>-Crear el layout del formulario<br>-Conectar la UI con el servicio del detalle<br>-Implementar los mensajes de validaciones<br>-Deshabilitar el botón “Crear” hasta que los campos obligatorios sean válidos<br>PRUEBAS<br>-Crear pruebas de integración<br>-Crear pruebas unitarias |
-| **Diseño UI** | <img width="228" height="493" alt="image" src="https://github.com/user-attachments/assets/b49b1c1e-5143-4801-986a-70cc312f5693" />
- |
+| **Diseño UI** | <img width="228" height="493" alt="image" src="https://github.com/user-attachments/assets/b49b1c1e-5143-4801-986a-70cc312f5693" /> |
+
+### Revisión
+| Criterio      | Comentario       | Realizado por |
+|---------------|------------------|---------------|
+| Completo      | La historia de usuario esta completa, tiene un alcance acotado y se observan las funcionalidades necesarias para la creación de un nuevo álbum, contemplando el diligenciamiento del formulario hasta la validación de los campos. | @cfninor      |
+| Consistente   | La historia es consistente, no se presentan contradicciones entre los criterios de aceptación, el DoD y las subtareas.| @cfninor      |
+| Negociable    | La historia de usuario es negociable, permite ajustes en el UI ajustado el diseño del formulario y mensajes de validación sin alterar el objetivo de registrar un nuevo álbum en el catálogo. | @cfninor      |
+| Valiosa       | La historia de usuario es valiosa, ya que permite al coleccionista agregar nuevo álbumes de manera controlada y validada, enriqueciendo el catálogo de la aplicación.  | @cfninor      |
+| Estimable     | La historia de usuario se puede estimar, los criterios de aceptación y subtareas son claros. | @cfninor      |
+| Pequeña       | La historia de usuario tiene un tamaño adecuado, ya que las subtareas pueden completarse en un máximo de 2 días por persona, manteniendo la implementación acotada entre las diferentes capas (back, front) | @cfninor      |
+| Comprobable   | La historia de usuario es comprobable, cuenta con suficientes criterios de aceptación para que pueda ser verificada. | @cfninor      |
 
 [↑ Volver al inicio](#top)
 
