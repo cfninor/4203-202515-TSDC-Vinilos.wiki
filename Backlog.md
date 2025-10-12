@@ -79,6 +79,17 @@
 | **Subtareas** |  BACK<br>-Crear DTO de salida<br>-Crear servicio para obtener listado de artistas<br>-Crear Validaciones<br> FRONT<br>-Crear el layout para el listado de artistas<br>-Conectar la UI con los service<br>-Cada item del listado debe tener foto y nombre<br> PRUEBAS<br>-Crear pruebas unitarias<br>-Crear pruebas de integración|
 | **Diseño UI** | <img width="228" height="692" alt="image" src="https://github.com/user-attachments/assets/0e9360f2-33f7-449c-84ff-a7163e2371ad" /> |
 
+### Revisión
+| Criterio      | Comentario       | Realizado por |
+|---------------|------------------|---------------|
+| Completo      | La historia de usuario esta completa, abarca la funcionalidad completa de la visualización del listado de artistas, incluyendo la búsqueda, manejo de errores y navegación hacia al detalle del artista. | @cfninor      |
+| Consistente   | La historia es consistente, no se presentan contradicciones entre los criterios de aceptación, el DoD y las subtareas.| @cfninor      |
+| Negociable    | La historia de usuario es negociable, permite ajustes en el UI, como la presentación del listado o los mensajes sin afectar el objetivo de mostrar a los artistas. | @cfninor      |
+| Valiosa       | La historia de usuario es valiosa, ya que facilita al usuario poder explorar los diferentes artistas y poder seleccionarlos, aportando valor a la experiencia de descubrimiento dentro de la aplicación. | @cfninor      |
+| Estimable     | La historia de usuario se puede estimar, los criterios de aceptación y subtareas son claros. | @cfninor      |
+| Pequeña       | La historia de usuario tiene un tamaño adecuado, ya que las subtareas pueden completarse en un máximo de 2 días por persona, manteniendo la implementación acotada entre las diferentes capas (back, front) | @cfninor      |
+| Comprobable   | La historia de usuario es comprobable, cuenta con suficientes criterios de aceptación para que pueda ser verificada. | @cfninor      |
+
 [↑ Volver al inicio](#top)
 
 ---
