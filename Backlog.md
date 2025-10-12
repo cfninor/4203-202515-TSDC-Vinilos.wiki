@@ -133,6 +133,17 @@
 | **Subtareas** | BACK<br>-Crear DTO de salida<br>-Crear servicio para obtener la lista paginada de coleccionistas<br>-Configurar la integración con el endpoint /collectors<br>-Agregar validaciones para manejar campos opcionales o nulos<br>-Manejar y retornar errores de red o respuesta inválida<br>FRONT<br>-Crear el layout<br>-Mostrar en el layout información relevante de los coleccionistas<br>-Conectar la UI con el servicio del detalle<br>-Implementar los mensajes de validaciones<br>PRUEBAS<br>-Crear pruebas de integración<br>-Crear pruebas unitarias |
 | **Diseño UI** | <img width="227" height="665" alt="image" src="https://github.com/user-attachments/assets/954ec85d-777a-4a03-9deb-6f3489edc6bd" /> |
 
+### Revisión
+| Criterio      | Comentario       | Realizado por |
+|---------------|------------------|---------------|
+| Completo      | La historia de usuario esta completa, tiene un alcance acotado y se observan las funcionalides necesarias para listar coleccionistas, visualización de nombre y alias y navegación hacia el detalle. | @cfninor      |
+| Consistente   | La historia es consistente, no se presentan contradicciones entre los criterios de aceptación, el DoD y las subtareas.| @cfninor      |
+| Negociable    | La historia de usuario es negociable, permite ajustes en el UI, visual o el tipo de información mostrada sin alterar el objetivo de listar y seleccionar coleccionistas. | @cfninor      |
+| Valiosa       | La historia de usuario es valiosa, ya que permite al usuario explorar y seleccionar coleccionistas de interés, mejorando la exploración dentro de la aplicación. | @cfninor      |
+| Estimable     | La historia de usuario se puede estimar, los criterios de aceptación y subtareas son claros. | @cfninor      |
+| Pequeña       | La historia de usuario tiene un tamaño adecuado, ya que las subtareas pueden completarse en un máximo de 2 días por persona, manteniendo la implementación acotada entre las diferentes capas (back, front) | @cfninor      |
+| Comprobable   | La historia de usuario es comprobable, cuenta con suficientes criterios de aceptación para que pueda ser verificada. | @cfninor      |
+
 [↑ Volver al inicio](#top)
 
 ---
