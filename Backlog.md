@@ -63,6 +63,17 @@
 | Pequeña       | La historia de usuario tiene un tamaño adecuado, ya que las subtareas pueden completarse en un máximo de 2 días por persona, manteniendo la implementación acotada entre las diferentes capas (back, front) | @cfninor      |
 | Comprobable   | La historia de usuario es comprobable, cuenta con suficientes criterios de aceptación para que pueda ser verificada. | @cfninor      |
 
+### Revisión #2
+| Criterio      | Comentario       | Realizado por |
+|---------------|------------------|---------------|
+| Completo      | La historia de usuario esta completa, tiene un alcance acotado y se observan las funcionalidades necesarias para que un usuario visitante pueda visualizar el detalle del álbum con portada, nombre, fecha, género y listado de tracks, dando detalle de la orientación del dispositivo y estados de carga. | @cfninor      |
+| Consistente   | La historia es consistente, los criterios de aceptación, el diseño UI y las subtareas definidas van en concordancia con lo planteado, | @cfninor      |
+| Negociable    | La historia de usuario es negociable, permite ajustes en el UI. | @cfninor      |
+| Valiosa       | La historia de usuario es valiosa, ya que brinda a los usuarios la posibilidad de explorar los tracks del álbum, mejorando la experiencia de descubrimiento dentro de la aplicación. | @cfninor      |
+| Estimable     | La historia de usuario se puede estimar, los criterios de aceptación y subtareas son claros. | @cfninor      |
+| Pequeña       | La historia de usuario tiene un tamaño adecuado, ya que las subtareas pueden completarse en un máximo de 2 días por persona, manteniendo la implementación acotada entre las diferentes capas (back, front) | @cfninor      |
+| Comprobable   | La historia de usuario es comprobable, cuenta con suficientes criterios de aceptación para que pueda ser verificada. | @cfninor      |
+
 [↑ Volver al inicio](#top)
 
 ---
