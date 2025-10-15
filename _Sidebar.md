@@ -5,12 +5,37 @@
 * 🗓️ **Reuniones**
   * [Semana 1](https://uniandes-my.sharepoint.com/:v:/g/personal/cf_ninor1_uniandes_edu_co/EX_TBK6qgOdIi9npctnCu2sBNmWpv1E-FmrfP-IFrMKmwg?e=cuQggd)
   * [Semana 2]()
+* 🔄 [Retrospectiva Inception](Retrospectiva-Inception)
 
 #### 🧩 Sprint 1
-* 
+* ✅ [HU Implementadas](HU-Implementadas-Sprint-1)
+* 🧱 [Arquitectura](Arquitectura-Sprint-1)
+* 🧪 [Estrategia de pruebas](Estrategia-Pruebas-Sprint-1)
+* 📋 [Artefactos de prueba](Artefactos-Prueba-Sprint-1)
+* 📦 [APK](APK-Sprint-1)
+* 🗓️ **Reuniones**
+  * [Semana 3]()
+  * [Semana 4]()
+* 🔄 [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 
 #### 🧩 Sprint 2
-* 
+* ✅ [HU Implementadas](HU-Implementadas-Sprint-2)
+* 🧱 [Arquitectura](Arquitectura-Sprint-2)
+* 🧪 [Estrategia de pruebas](Estrategia-Pruebas-Sprint-2)
+* 📋 [Artefactos de prueba](Artefactos-Prueba-Sprint-2)
+* 📦 [APK](APK-Sprint-2)
+* 🗓️ **Reuniones**
+  * [Semana 5]()
+  * [Semana 6]()
+* 🔄 [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
 
 #### 🧩 Sprint 3
-* 
+* ✅ [HU Implementadas](HU-Implementadas-Sprint-3)
+* 🧱 [Arquitectura](Arquitectura-Sprint-3)
+* 🧪 [Estrategia de pruebas](Estrategia-Pruebas-Sprint-3)
+* 📋 [Artefactos de prueba](Artefactos-Prueba-Sprint-3)
+* 📦 [APK](APK-Sprint-3)
+* 🗓️ **Reuniones**
+  * [Semana 7]()
+  * [Semana 8]()
+* 🔄 [Retrospectiva Sprint 3](Retrospectiva-Sprint-3)
