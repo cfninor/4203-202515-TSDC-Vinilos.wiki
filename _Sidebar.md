@@ -4,7 +4,7 @@
 * 🎨 [Wireframe navegable](https://www.figma.com/proto/O56K1e45zcLKw93u5kIHEU/Vinilos?page-id=0%3A1&node-id=1-4&viewport=336%2C67%2C0.52&t=o6xYv8zWfGDqpA23-1&scaling=min-zoom&content-scaling=fixed)
 * 🗓️ **Reuniones**
   * [Semana 1](https://uniandes-my.sharepoint.com/:v:/g/personal/cf_ninor1_uniandes_edu_co/EX_TBK6qgOdIi9npctnCu2sBNmWpv1E-FmrfP-IFrMKmwg?e=cuQggd)
-  * [Semana 2]()
+  * [Semana 2](https://uniandes-my.sharepoint.com/:v:/g/personal/cf_ninor1_uniandes_edu_co/EcnAgGp4mExPtD24INPDRNMBXdb1zaesaIrdDuP3-aHXMA?e=yJ0aEf)
 * 🔄 [Retrospectiva Inception](Retrospectiva-Inception)
 
 #### 🧩 Sprint 1
