@@ -14,7 +14,7 @@
 * 📋 [Artefactos de prueba](Artefactos-Prueba-Sprint-1)
 * 📦 [APK](APK-Sprint-1)
 * 🗓️ **Reuniones**
-  * [Semana 3]()
+  * [Semana 3](https://uniandes-my.sharepoint.com/:v:/g/personal/cf_ninor1_uniandes_edu_co/EQ43z3EMx_NHrLwtPVPLkKMBU-sw-SdB42YZBMcWOQM5Wg)
   * [Semana 4]()
 * 🔄 [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 
