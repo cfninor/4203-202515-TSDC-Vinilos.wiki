@@ -9,7 +9,7 @@
 #### 🧩 Sprint 1
 * ✅ [HU Implementadas](HU-Implementadas-Sprint-1)
 * 🧱 [Arquitectura](Arquitectura-Sprint-1)
-* 🧪 [Estrategia de pruebas](Estrategia-Pruebas-Sprint-1)
+* 🧪 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/j_rodriguezg_uniandes_edu_co/EVFvPE5GpKZOrLd5Pvkl_LsBcyl_hTYHoUeoDu68nLtLKg?e=fkvgHE)
 * 📋 [Artefactos de prueba](Artefactos-Prueba-Sprint-1)
 * 📦 [APK](APK-Sprint-1)
 * 🗓️ **Reuniones**
