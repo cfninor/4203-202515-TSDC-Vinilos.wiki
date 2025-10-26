@@ -5,7 +5,6 @@
 * 🗓️ **Reuniones**
   * [Semana 1](https://uniandes-my.sharepoint.com/:v:/g/personal/cf_ninor1_uniandes_edu_co/EX_TBK6qgOdIi9npctnCu2sBNmWpv1E-FmrfP-IFrMKmwg?e=cuQggd)
   * [Semana 2](https://uniandes-my.sharepoint.com/:v:/g/personal/cf_ninor1_uniandes_edu_co/EcnAgGp4mExPtD24INPDRNMBXdb1zaesaIrdDuP3-aHXMA?e=yJ0aEf)
-* 🔄 [Retrospectiva Inception](Retrospectiva-Inception)
 
 #### 🧩 Sprint 1
 * ✅ [HU Implementadas](HU-Implementadas-Sprint-1)
@@ -16,7 +15,7 @@
 * 🗓️ **Reuniones**
   * [Semana 3](https://uniandes-my.sharepoint.com/:v:/g/personal/cf_ninor1_uniandes_edu_co/EQ43z3EMx_NHrLwtPVPLkKMBU-sw-SdB42YZBMcWOQM5Wg)
   * [Semana 4]()
-* 🔄 [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
+* 🔄 [Retrospectiva Inception](Retrospectiva-Inception)
 
 #### 🧩 Sprint 2
 * ✅ [HU Implementadas](HU-Implementadas-Sprint-2)
@@ -27,7 +26,7 @@
 * 🗓️ **Reuniones**
   * [Semana 5]()
   * [Semana 6]()
-* 🔄 [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
+* 🔄 [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 
 #### 🧩 Sprint 3
 * ✅ [HU Implementadas](HU-Implementadas-Sprint-3)
@@ -38,4 +37,4 @@
 * 🗓️ **Reuniones**
   * [Semana 7]()
   * [Semana 8]()
-* 🔄 [Retrospectiva Sprint 3](Retrospectiva-Sprint-3)
+* 🔄 [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
