@@ -14,7 +14,7 @@
 * 📦 [APK](https://uniandes-my.sharepoint.com/:u:/g/personal/j_rodriguezg_uniandes_edu_co/ETyYMKZgl25Kl82iqDHYwWUBzvmnfFkZ3v6B4Ce2OwWtyQ?e=Je8CBd)
 * 🗓️ **Reuniones**
   * [Semana 3](https://uniandes-my.sharepoint.com/:v:/g/personal/cf_ninor1_uniandes_edu_co/EQ43z3EMx_NHrLwtPVPLkKMBU-sw-SdB42YZBMcWOQM5Wg)
-  * [Semana 4]()
+  * [Semana 4](https://uniandes-my.sharepoint.com/:v:/g/personal/cf_ninor1_uniandes_edu_co/EZyUVeUAgCZBhXlxuM__ygQBdgEj11NFIeMpOwoWXeh7hg)
 * 🔄 [Retrospectiva Inception](Retrospectiva-Inception)
 
 #### 🧩 Sprint 2
