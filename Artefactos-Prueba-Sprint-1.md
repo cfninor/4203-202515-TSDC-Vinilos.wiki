@@ -56,6 +56,7 @@ A continuación, se anexa el enlace a la grabación de video que muestra la ejec
 
 En el video se puede observar cómo Espresso controla la aplicación para realizar las validaciones descritas anteriormente.
 
+[Ejecución de Pruebas Automatizadas](https://uniandes-my.sharepoint.com/:v:/g/personal/d_beltran_uniandes_edu_co/EfxqUjNbbe5MkcJlyU1119QBt2OpBqYbpHchJYbVS6HZDw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7UPpjY)
 
 ---
 
