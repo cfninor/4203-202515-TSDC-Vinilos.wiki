@@ -9,7 +9,7 @@
 #### 🧩 Sprint 1
 * ✅ [HU Implementadas](HU-Implementadas-Sprint-1)
 * 🧱 [Arquitectura](Arquitectura-Sprint-1)
-* 🧪 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/j_rodriguezg_uniandes_edu_co/EVFvPE5GpKZOrLd5Pvkl_LsBcyl_hTYHoUeoDu68nLtLKg?e=fkvgHE)
+* 🧪 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/d_beltran_uniandes_edu_co/ET2XWr9Fi8BEnchvcoJftW0Bbz-T8UiOh8qq6OwmZMwViQ?e=3PBeQr)
 * 📋 [Artefactos de prueba](Artefactos-Prueba-Sprint-1)
 * 📦 [APK](https://uniandes-my.sharepoint.com/:u:/g/personal/j_rodriguezg_uniandes_edu_co/ETyYMKZgl25Kl82iqDHYwWUBzvmnfFkZ3v6B4Ce2OwWtyQ?e=Je8CBd)
 * 🗓️ **Reuniones**
