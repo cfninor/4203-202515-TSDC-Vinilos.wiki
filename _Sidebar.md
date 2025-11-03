@@ -11,7 +11,7 @@
 * 🧱 [Arquitectura](Arquitectura-Sprint-1)
 * 🧪 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/d_beltran_uniandes_edu_co/ET2XWr9Fi8BEnchvcoJftW0Bbz-T8UiOh8qq6OwmZMwViQ?e=3PBeQr)
 * 📋 [Artefactos de prueba](Artefactos-Prueba-Sprint-1)
-* 📦 [APK](https://uniandes-my.sharepoint.com/:u:/g/personal/j_rodriguezg_uniandes_edu_co/ETyYMKZgl25Kl82iqDHYwWUBzvmnfFkZ3v6B4Ce2OwWtyQ?e=Je8CBd)
+* 📦 [APK](https://uniandes-my.sharepoint.com/:u:/g/personal/v_camacho_uniandes_edu_co/EY8VHAZySY5Fr17DgkIxhzEBqzTQUbDu63py3rl29vwJcA?e=T9gcFT)
 * 🗓️ **Reuniones**
   * [Semana 3](https://uniandes-my.sharepoint.com/:v:/g/personal/cf_ninor1_uniandes_edu_co/EQ43z3EMx_NHrLwtPVPLkKMBU-sw-SdB42YZBMcWOQM5Wg)
   * [Semana 4](https://uniandes-my.sharepoint.com/:v:/g/personal/cf_ninor1_uniandes_edu_co/EZyUVeUAgCZBhXlxuM__ygQBdgEj11NFIeMpOwoWXeh7hg)
