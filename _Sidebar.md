@@ -20,7 +20,7 @@
 #### 🧩 Sprint 2
 * ✅ [HU Implementadas](HU-Implementadas-Sprint-2)
 * 🧱 [Arquitectura](Arquitectura-Sprint-2)
-* 🧪 [Estrategia de pruebas](Estrategia-Pruebas-Sprint-2)
+* 🧪 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/d_beltran_uniandes_edu_co/ESC2OqTBBe1PgOrmKbagf_AByLDCFRDiTqepPRRn0LdRBA?e=CJfFf7)
 * 📋 [Artefactos de prueba](Artefactos-Prueba-Sprint-2)
 * 📦 [APK](APK-Sprint-2)
 * 🗓️ **Reuniones**
@@ -31,7 +31,7 @@
 #### 🧩 Sprint 3
 * ✅ [HU Implementadas](HU-Implementadas-Sprint-3)
 * 🧱 [Arquitectura](Arquitectura-Sprint-3)
-* 🧪 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/d_beltran_uniandes_edu_co/ESC2OqTBBe1PgOrmKbagf_AByLDCFRDiTqepPRRn0LdRBA?e=CJfFf7)
+* 🧪 [Estrategia de pruebas](Estrategia-Pruebas-Sprint-3)
 * 📋 [Artefactos de prueba](Artefactos-Prueba-Sprint-3)
 * 📦 [APK](APK-Sprint-3)
 * 🗓️ **Reuniones**
