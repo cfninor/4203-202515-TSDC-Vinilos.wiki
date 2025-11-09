@@ -26,6 +26,7 @@
 * 🗓️ **Reuniones**
   * [Semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/cf_ninor1_uniandes_edu_co/Ec_jEMx1ApRImCAs6loLoygBVlXRkvUxDCBgSjaOfly1lg)
   * [Semana 6]()
+* 📊 [Velocidad Sprint 1](Velocidad-Sprint-1)
 * 🔄 [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 
 #### 🧩 Sprint 3
