@@ -23,7 +23,7 @@
 * 🧪 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/d_beltran_uniandes_edu_co/ESC2OqTBBe1PgOrmKbagf_AByLDCFRDiTqepPRRn0LdRBA?e=CJfFf7)
 * 📋 [Artefactos de prueba](Artefactos-Prueba-Sprint-2)
 * 🎯 [Artefactos de performance](Artefactos-Performance-Sprint-2)
-* 📦 [APK](APK-Sprint-2)
+* 📦 [APK](https://uniandes-my.sharepoint.com/:u:/g/personal/d_beltran_uniandes_edu_co/EZO8_7svUehCso_jP0Zd5icBU3VMezSBce38eYCYV68xEw?e=ee5kAC)
 * 🗓️ **Reuniones**
   * [Semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/cf_ninor1_uniandes_edu_co/Ec_jEMx1ApRImCAs6loLoygBVlXRkvUxDCBgSjaOfly1lg)
   * [Semana 6]()
