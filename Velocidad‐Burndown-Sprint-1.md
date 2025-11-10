@@ -11,6 +11,10 @@
 
 ### Gráfica de Velocidad
 
-
+<img width="592" alt="Gráfica de Velocidad" src="https://github.com/user-attachments/assets/184ed890-39d0-41cf-829b-b3ec2b755cd7" />
 
 ---
+
+### Gráfica de Burndown
+
+<img width="650"  alt="Gráfica de Burndown" src="https://github.com/user-attachments/assets/f6b25001-960c-4429-a5bb-99311eee279e" />
