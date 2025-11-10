@@ -27,7 +27,7 @@
 * 🗓️ **Reuniones**
   * [Semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/cf_ninor1_uniandes_edu_co/Ec_jEMx1ApRImCAs6loLoygBVlXRkvUxDCBgSjaOfly1lg)
   * [Semana 6]()
-* 📊 [Velocidad Sprint 1](Velocidad-Sprint-1)
+* 📊 [Velocidad-Burndown Sprint 1](https://github.com/cfninor/4203-202515-TSDC-Vinilos/wiki/Velocidad%E2%80%90Burndown-Sprint-1)
 * 🔄 [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 
 #### 🧩 Sprint 3
