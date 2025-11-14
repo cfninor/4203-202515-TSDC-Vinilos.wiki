@@ -26,7 +26,7 @@
 * 📦 [APK](https://uniandes-my.sharepoint.com/:u:/g/personal/d_beltran_uniandes_edu_co/EZO8_7svUehCso_jP0Zd5icBU3VMezSBce38eYCYV68xEw?e=ee5kAC)
 * 🗓️ **Reuniones**
   * [Semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/cf_ninor1_uniandes_edu_co/Ec_jEMx1ApRImCAs6loLoygBVlXRkvUxDCBgSjaOfly1lg)
-  * [Semana 6]()
+  * [Semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/cf_ninor1_uniandes_edu_co/IQCpgZR8_I8XSIwBXd-d_hm-AWvXt5kgNlAUU6kGptsX__w)
 * 📊 [Velocidad-Burndown Sprint 1](https://github.com/cfninor/4203-202515-TSDC-Vinilos/wiki/Velocidad%E2%80%90Burndown-Sprint-1)
 * 🔄 [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 
