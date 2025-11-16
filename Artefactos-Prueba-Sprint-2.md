@@ -61,8 +61,16 @@ Gracias a esta herramienta es posible identificar picos anómalos, fugas de memo
 ---
 Las optimizaciones realizadas fortalecen el rendimiento de la aplicación y mejoran su comportamiento frente a escenarios de presión de memoria. La combinación de ajustes en la jerarquía de vistas, la implementación correcta de onTrimMemory() y el uso de herramientas como Lint y Profiler permiten que la aplicación sea más eficiente, estable y alineada con las buenas prácticas de desarrollo móvil enseñadas en clase.
 
-# Gráficos de Live Telemetry post optimización
+# Gráficos de Live Telemetry
+
+Se hizo seguimiento al uso de memoria de la aplicación antes y después de optimizar el uso de la memoria. Para ambos casos se siguió un mismo recorrido por la aplicación, donde se inicia navegando por la interfaz y clickeando sobre objetos que generan redirección a pantallas o detalles y por último se hace uso de las barras de búsqueda de las pantallas que tienen dicha feature.
+
+pre optimización
+
+<img width="1834" height="447" alt="image" src="https://github.com/user-attachments/assets/f5207ebd-7d9d-482f-8618-b717e55ac477" />
+
+post optimización
 
 <img width="1843" height="405" alt="image" src="https://github.com/user-attachments/assets/62e0a264-d4c4-4461-95ff-7e99538eff7d" />
 
-El perfil de memoria de la aplicación es saludable. El consumo de recursos es predecible y coherente con las acciones del usuario, como navegar entre pantallas y realizar búsquedas. La presencia constante de eventos de recolección de basura (Garbage Collection) indica que no hay fugas de memoria evidentes, y el uso de CPU en picos cortos demuestra que las operaciones son eficientes. Las optimizaciones y la arquitectura MVVM implementadas están funcionando correctamente.
+Una vez optimizada la aplicación notamos que el perfil de memoria de la aplicación es saludable. El consumo de recursos es predecible y coherente con las acciones del usuario, como navegar entre pantallas y realizar búsquedas. La presencia constante de eventos de recolección de basura (Garbage Collection) indica que no hay fugas de memoria evidentes, y el uso de CPU en picos cortos demuestra que las operaciones son eficientes. Las optimizaciones y la arquitectura MVVM implementadas están funcionando correctamente.
