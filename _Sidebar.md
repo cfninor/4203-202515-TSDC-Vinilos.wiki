@@ -20,8 +20,7 @@
 #### 🧩 Sprint 2
 * ✅ [HU Implementadas](HU-Implementadas-Sprint-2)
 * 🧱 [Arquitectura](Arquitectura-Sprint-2)
-* 🧪 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/d_beltran_uniandes_edu_co/ESC2OqTBBe1PgOrmKbagf_AByLDCFRDiTqepPRRn0LdRBA?e=CJfFf7)
-* 📋 [Artefactos de prueba](Artefactos-Prueba-Sprint-2)
+* 🧪 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/d_beltran_uniandes_edu_co/IQB1d_mNI2YBRJ1la3Ulqk-EAaJa8IMXSt0pamo4srfq2xs?e=xEDD5l)
 * 🎯 [Artefactos de performance](Artefactos-Performance-Sprint-2)
 * 📦 [APK](https://uniandes-my.sharepoint.com/:u:/g/personal/d_beltran_uniandes_edu_co/EZO8_7svUehCso_jP0Zd5icBU3VMezSBce38eYCYV68xEw?e=ee5kAC)
 * 🗓️ **Reuniones**
