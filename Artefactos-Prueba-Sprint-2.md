@@ -135,7 +135,7 @@ Alineación con Objetivos (TNT):
 
 Se adjunta la evidencia de la ejecución exitosa del conjunto completo de pruebas automatizadas. El video muestra cómo Espresso controla la aplicación en un emulador para realizar las validaciones descritas, demostrando el correcto funcionamiento de las funcionalidades del Sprint 2.
 
-
+[Evidencia de Ejecución de Pruebas](https://uniandes-my.sharepoint.com/:v:/g/personal/d_beltran_uniandes_edu_co/IQBZR6xnIIFTSZo5ZuN2C7XaAcUSn7O88xMmzQ2c80dhR6E?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=a6EGg3)
 
 ---
 
