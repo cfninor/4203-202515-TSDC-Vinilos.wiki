@@ -2,14 +2,14 @@
 
 - [Informe de Pruebas (Sprint 2)](#informe-de-pruebas-sprint-2)
 - [1. Resumen de Resultados](#1-resumen-de-resultados)
-- [2. Implementación de Pruebas con Espresso](#2-implementacion-de-pruebas-con-espresso)
-  - [2.1. Pruebas de Integración (Cliente-API)](#21-pruebas-de-integracion-cliente-api)
+- [2. Implementación de Pruebas con Espresso](#2-implementación-de-pruebas-con-espresso)
+  - [2.1. Pruebas de Integración (Cliente-API)](#21-pruebas-de-integración-cliente-api)
   - [2.2. Pruebas de Usabilidad y Flujo de Interfaz (Funcionales E2E)](#22-pruebas-de-usabilidad-y-flujo-de-interfaz-funcionales-e2e)
-  - [2.3. Pruebas de Regresión Automatizadas](#23-pruebas-de-regresion-automatizadas)
+  - [2.3. Pruebas de Regresión Automatizadas](#23-pruebas-de-regresión-automatizadas)
 - [3. Cobertura Detallada de Pruebas](#3-cobertura-detallada-de-pruebas)
 - [4. Evidencias](#4-evidencias)
-- [Optimización del Uso de Memoria en la Aplicación](#optimizacion-del-uso-de-memoria-en-la-aplicacion)
-- [Gráficos de Live Telemetry](#graficos-de-live-telemetry)
+- [Optimización del Uso de Memoria en la Aplicación](#optimización-del-uso-de-memoria-en-la-aplicación)
+- [Gráficos de Live Telemetry](#gráficos-de-live-telemetry)
 
 ---
 
