@@ -42,15 +42,30 @@ Este patrón fundamental separa la lógica de negocio de la interfaz de usuario 
 ---
 
 ## Patrón Repositorio (Repository Pattern)
-Este patrón actúa como una única fuente de verdad para los datos de la aplicación, abstrayendo el origen de los mismos.
+Este patrón actúa como una abstracción entre la capa de datos y el ViewModel, permitiendo que este último no dependa de implementaciones concretas.
 
-- **Ubicación:** `com.example.appvinilos.repository`  
-- **Archivo:** `AlbumRepository.kt`  
-- **Función:**  
-  El `AlbumViewModel` le pide los datos al `AlbumRepository` (por ejemplo, `albumRepository.getAlbums()`).  
-  El repositorio es quien decide de dónde obtenerlos (red o caché).  
-  Esto permite flexibilidad: actualmente obtiene los datos directamente del servicio de red (`VinilosApiService`),  
-  pero se podría añadir fácilmente lógica de *caching* sin modificar el `ViewModel`.
+### Estructura actual
+
+El proyecto implementa el patrón de repositorio usando interfaces y clases concretas, siguiendo prácticas recomendadas de Clean Architecture y SOLID.
+Para cada tipo de dato existe:
+Una interfaz que define el contrato del repositorio (qué operaciones se pueden hacer).
+Una implementación concreta responsable de obtener los datos (cómo se realizan esas operaciones).
+
+### Integración con el ViewModel
+
+El AlbumViewModel depende de la interfaz, no de AlbumRepositoryImpl, lo cual logra:
+Desacoplamiento
+Inversión de dependencias (SOLID: D)
+Facilidad para hacer pruebas unitarias
+
+### Ventajas del cambio
+
+Facilita pruebas unitarias (FakeRepository)
+Permite cambiar la fuente de datos (API → caché → base de datos local) sin modificar el ViewModel
+Reduce el acoplamiento
+Hace que la arquitectura sea más limpia, extensible y mantenible
+
+
 
 ---
 
@@ -70,11 +85,15 @@ Esta capa se encarga exclusivamente de la comunicación con la API externa (el b
 
 ## Flujo de Datos
 
-1. La **Vista** (`MainActivity`) le pide al **ViewModel** (`AlbumViewModel`) que cargue los álbumes.  
-2. El **ViewModel** le pide los álbumes al **Repositorio** (`AlbumRepository`).  
-3. El **Repositorio** se los solicita al **Adaptador de Servicio** (`VinilosApiService`).  
-4. El **Adaptador de Servicio**, usando Retrofit, realiza la llamada a la red.  
-5. Los datos regresan por el mismo camino:  
-   - El **Repositorio** los recibe y se los pasa al **ViewModel**.  
-   - El **ViewModel** actualiza su `LiveData`.  
-   - La **Vista**, que está observando, se redibuja automáticamente para mostrar la lista de álbumes.
+
+
+La Vista (Activity/Fragment) solicita datos al ViewModel.
+
+El ViewModel llama a los métodos definidos en la interfaz AlbumRepository.
+
+La implementación concreta (AlbumRepositoryImpl) ejecuta la operación real (solicitud a la API).
+
+El Servicio (VinylsApiService) obtiene los datos del backend.
+
+Los datos vuelven por la cadena:
+Servicio → RepositorioImpl → ViewModel → LiveData → Vista.
