@@ -7,6 +7,7 @@
 <img alt="Sprint 2 - Diagrama de Componentes" src="https://github.com/user-attachments/assets/f3a1d7ea-709d-42d2-9d4e-46115f788411" />
 
 ## **Diagrama de Paquetes (Versión 2.0):**
+<img width="562" alt="Diagrama de Paquetes" src="https://github.com/user-attachments/assets/366cc333-ab94-46f0-a3f6-038e3a58ee94" />
 
 ## **Diagrama de Flujo (Versión 1.0):**
 <img alt="Sprint 2 - Diagrama de Paquetes" src="https://github.com/user-attachments/assets/fde20c23-c2ca-486b-81aa-20ad9b2f8712" />
