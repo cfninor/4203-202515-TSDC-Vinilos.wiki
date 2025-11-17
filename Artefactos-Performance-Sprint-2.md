@@ -34,17 +34,25 @@ Dispatchers.Main: ejecuta operaciones en el hilo principal de la UI.
 ## 3. Análisis detallado de la implementación en AlbumViewModel.kt
 3.1 Función fetchAlbums()
 
+`
 fun fetchAlbums() {
     viewModelScope.launch {              // Paso 1
+
         try {
             val albumList = albumRepository.getAlbums()  // Paso 2
+
             allAlbums = albumList
+
             _albums.postValue(albumList)                 // Paso 3
+
         } catch (e: Exception) {
+
             // Manejo de errores
         }
     }
-}
+}`
+
+
 
 
 Paso 1 — viewModelScope.launch:
@@ -57,20 +65,27 @@ Paso 3 — _albums.postValue(albumList):
 Una vez obtenidos los datos, se actualiza el LiveData desde un hilo secundario mediante postValue(). La vista observa este LiveData y actualiza la UI en el hilo principal.
 
 3.2 Función searchAlbums(query: String)
+
+`
 fun searchAlbums(query: String) {
+
     viewModelScope.launch(Dispatchers.Default) {     // Paso 1
+
         val filteredList = if (query.isEmpty()) {
             allAlbums
         } else {
+
             allAlbums.filter {                       // Paso 2
                 it.name.contains(query, ignoreCase = true)
             }
         }
         withContext(Dispatchers.Main) {              // Paso 3
+
             _albums.value = filteredList             // Paso 4
+
         }
     }
-}
+}`
 
 
 Paso 1 — Dispatchers.Default:
@@ -151,24 +166,88 @@ Consumo energético.
 
 Gracias a esta herramienta es posible identificar picos anómalos, fugas de memoria o comportamientos inesperados relacionados con imágenes, navegación o ciclos de vida.
 
-## Conclusión
+# Gráficos de Live Telemetry
 
-Las optimizaciones realizadas fortalecen el rendimiento de la aplicación y mejoran su comportamiento frente a escenarios de presión de memoria. La combinación de ajustes en la jerarquía de vistas, la implementación correcta de onTrimMemory() y el uso de herramientas como Lint y Profiler permiten que la aplicación sea más eficiente, estable y alineada con las buenas prácticas de desarrollo móvil enseñadas en clase.
+Se hizo seguimiento al uso de memoria de la aplicación antes y después de optimizar el uso de la memoria. Para ambos casos se siguió un mismo recorrido por la aplicación, donde se inicia navegando por la interfaz y clickeando sobre objetos que generan redirección a pantallas o detalles y por último se hace uso de las barras de búsqueda de las pantallas que tienen dicha feature.
+
+pre optimización
+
+<img width="1834" height="447" alt="image" src="https://github.com/user-attachments/assets/f5207ebd-7d9d-482f-8618-b717e55ac477" />
+
+post optimización
+
+<img width="1843" height="405" alt="image" src="https://github.com/user-attachments/assets/62e0a264-d4c4-4461-95ff-7e99538eff7d" />
+
+Una vez optimizada la aplicación notamos que el perfil de memoria de la aplicación es saludable. El consumo de recursos es predecible y coherente con las acciones del usuario, como navegar entre pantallas y realizar búsquedas. La presencia constante de eventos de recolección de basura (Garbage Collection) indica que no hay fugas de memoria evidentes, y el uso de CPU en picos cortos demuestra que las operaciones son eficientes. Las optimizaciones y la arquitectura MVVM implementadas están funcionando correctamente.
 
 
+# Perfilamiento de Historias de Usuario y Consumo de Recursos en la Aplicación “Vinilos”
+## 1. Objetivo
+
+Este informe presenta los resultados del proceso de perfilamiento de rendimiento realizado sobre la aplicación Vinilos.
+El objetivo principal fue evaluar el consumo de recursos —CPU, memoria y manejo de hilos— en tres dispositivos móviles reales, al ejecutar las historias de usuario relacionadas con la consulta de álbumes, artistas y coleccionistas. El análisis permite identificar comportamientos anómalos, potenciales cuellos de botella y validar la eficiencia de la arquitectura implementada.
+
+## 2. Metodología
+Herramienta utilizada
+
+Android Studio Profiler
+Utilizado para capturar métricas en tiempo real sobre uso de CPU, asignación de memoria, número de hilos activos y comportamiento gráfico durante la ejecución de la app.
+
+Historias de usuario perfiladas
+
+Correspondientes al módulo de consulta:
+
+HU01 — Consultar catálogo de álbumes
+
+HU02 — Consultar información detallada de un álbum
+
+HU03 — Consultar listado de artistas
+
+HU04 — Consultar información detallada de un artista
+
+HU05 — Consultar listado de coleccionistas
+
+Estas historias implican carga de datos vía API, renderizado de RecyclerViews, navegación entre fragments y filtrado.
+
+Métricas Analizadas
+
+CPU (LIVE_CPU): actividad del procesador durante carga, scroll y navegación.
+
+Memoria: uso de memoria Java, nativa, gráfica y stack.
+
+Threads: número de hilos activos creados por la aplicación.
+
+## 3. Especificaciones de los dispositivos de prueba
 
 
-prueba de rendimiento con un Tekno spark 10 - android 13 - 8gb de ram - gpu helio g88
+Dispositivo | Modelo | Android | RAM | Procesador / GPU
+-- | -- | -- | -- | --
+1. Gama baja | Tecno Spark 10 | 13 | 8 GB | Helio G88
+2. Gama media | Xiaomi Redmi Note 11 Pro | 12 | 6 GB | Helio G96
+3. Gama media | Samsung A15 (Dimensity) | 13 | 8 GB | Dimensity 6100
+
+## 4. Resultados y Análisis
+
+Tekno spark 10 
 
 <img width="1392" height="476" alt="image" src="https://github.com/user-attachments/assets/8b9b3f98-9739-4fe9-bf16-0216c6ab73eb" />
 
 
-Xiaomi redmi note 11 pro - Android 12 - 6GB Ram CPU Helio G96
+Xiaomi redmi note 11 pro
 
 <img width="1393" height="444" alt="image" src="https://github.com/user-attachments/assets/914bca17-0054-4b76-9ed1-2ab9d252c323" />
 
 
-Samsung A RAM 8Gm procesador Dimensity6100
+Samsung A15
 
 <img width="1411" height="486" alt="image" src="https://github.com/user-attachments/assets/34eb3a28-9f13-4574-ad58-b1fb614a727c" />
+
+El perfilamiento realizado sobre las historias de usuario evidenció que la mayor carga de recursos se produce específicamente durante el uso de la funcionalidad de búsqueda en las pantallas de álbumes y artistas. En estos escenarios, se observaron picos breves en CPU correspondientes al filtrado de listas, especialmente en el dispositivo de menor gama. Sin embargo, estos picos fueron esperados y no afectaron la fluidez de la interfaz gracias a que el filtrado se ejecuta en un dispatcher optimizado para operaciones de CPU.
+
+En contraste, el resto de las funcionalidades mostró un comportamiento estable y eficiente en los tres dispositivos evaluados. La navegación entre secciones, la carga inicial de datos y la visualización de detalles de álbumes, artistas y coleccionistas mantuvieron un uso constante y moderado tanto de CPU como de memoria, sin indicios de bloqueos, ralentizaciones o fugas de memoria.
+
+En general, el comportamiento observado confirma que la arquitectura de la aplicación maneja correctamente la concurrencia y la gestión de recursos, concentrando los picos únicamente en las operaciones de filtrado lo cual es natural y esperado y manteniendo un rendimiento sólido en todas las demás interacciones del usuario.
+
+
+
 
