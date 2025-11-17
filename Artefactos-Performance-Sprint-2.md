@@ -1,3 +1,96 @@
+# Implementación de Hilos y Co-rutinas
+## 1. Objetivo de la implementación
+
+El uso de co-rutinas en la aplicación Vinilos tiene como propósito gestionar de manera eficiente las operaciones de larga duración, especialmente las llamadas de red necesarias para obtener información desde la API. Estas tareas, si se ejecutan en el hilo principal (UI Thread), pueden bloquear la interfaz y generar errores del tipo Application Not Responding (ANR).
+
+La implementación sigue las buenas prácticas recomendadas por Google para el desarrollo moderno en Android, priorizando una ejecución asíncrona segura, legible y optimizada.
+
+## 2. Componentes y tecnologías utilizadas
+
+La solución se fundamenta en la integración de los siguientes elementos:
+
+• Kotlin Coroutines
+
+Framework de concurrencia que permite escribir código asíncrono de manera secuencial y fácil de mantener.
+
+• ViewModel (androidx.lifecycle.ViewModel)
+
+Componente encargado de manejar la lógica y los datos de la interfaz, manteniéndose activo incluso ante cambios de configuración.
+
+• viewModelScope
+
+Ámbito integrado en la clase ViewModel desde el cual se lanzan co-rutinas seguras. Las co-rutinas creadas aquí se cancelan automáticamente cuando el ViewModel se destruye, evitando fugas de memoria.
+
+• Dispatchers
+
+Definen en qué hilo se ejecuta cada co-rutina:
+
+Dispatchers.IO: óptimo para operaciones de red o lectura/escritura en disco.
+
+Dispatchers.Default: diseñado para tareas intensivas de CPU, como filtrado o cálculos.
+
+Dispatchers.Main: ejecuta operaciones en el hilo principal de la UI.
+
+## 3. Análisis detallado de la implementación en AlbumViewModel.kt
+3.1 Función fetchAlbums()
+
+fun fetchAlbums() {
+    viewModelScope.launch {              // Paso 1
+        try {
+            val albumList = albumRepository.getAlbums()  // Paso 2
+            allAlbums = albumList
+            _albums.postValue(albumList)                 // Paso 3
+        } catch (e: Exception) {
+            // Manejo de errores
+        }
+    }
+}
+
+
+Paso 1 — viewModelScope.launch:
+Se inicia una co-rutina asociada al ciclo de vida del ViewModel. Aunque inicia en Dispatchers.Main, las bibliotecas modernas como Retrofit cambian automáticamente a Dispatchers.IO para ejecutar la solicitud de red.
+
+Paso 2 — albumRepository.getAlbums():
+La llamada a la API se ejecuta en un hilo de fondo, permitiendo que la UI continúe respondiendo sin bloqueos.
+
+Paso 3 — _albums.postValue(albumList):
+Una vez obtenidos los datos, se actualiza el LiveData desde un hilo secundario mediante postValue(). La vista observa este LiveData y actualiza la UI en el hilo principal.
+
+3.2 Función searchAlbums(query: String)
+fun searchAlbums(query: String) {
+    viewModelScope.launch(Dispatchers.Default) {     // Paso 1
+        val filteredList = if (query.isEmpty()) {
+            allAlbums
+        } else {
+            allAlbums.filter {                       // Paso 2
+                it.name.contains(query, ignoreCase = true)
+            }
+        }
+        withContext(Dispatchers.Main) {              // Paso 3
+            _albums.value = filteredList             // Paso 4
+        }
+    }
+}
+
+
+Paso 1 — Dispatchers.Default:
+Se indica explícitamente que la operación debe ejecutarse en un hilo optimizado para tareas intensivas de CPU.
+
+Paso 2 — Filtrado:
+La lista de álbumes se procesa sin afectar el rendimiento del hilo principal.
+
+Paso 3 — withContext(Dispatchers.Main):
+Finalizado el cálculo, se regresa al hilo principal de manera segura.
+
+Paso 4 — _albums.value = filteredList:
+Al estar en el hilo de la UI, es válido actualizar el LiveData usando .value, lo que actualiza inmediatamente la interfaz.
+
+## 4. Conclusión
+
+La aplicación integra de manera correcta y eficiente las co-rutinas de Kotlin junto con ViewModel y LiveData para manejar tareas de red y operaciones intensivas sin bloquear la interfaz.
+El uso de viewModelScope garantiza la cancelación automática de co-rutinas cuando el ViewModel se destruye, previniendo fugas de memoria. Al delegar cada operación al dispatcher adecuado, la aplicación mantiene una experiencia fluida, estable y libre de errores ANR.
+
+
 # Informe de Optimización del Uso de Memoria en la Aplicación
 
 Con el objetivo de mejorar el rendimiento general de la aplicación y cumplir con las buenas prácticas planteadas en la clase de Desarrollo Móvil, se realizaron una serie de ajustes orientados específicamente a optimizar el uso de memoria. Estas mejoras se organizaron en tres ejes principales: micro-optimización de layouts, adaptación del comportamiento de la app frente a escenarios de baja memoria y uso de herramientas de análisis estático y dinámico.
