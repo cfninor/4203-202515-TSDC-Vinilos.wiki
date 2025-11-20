@@ -37,6 +37,6 @@
 * 📋 [Artefactos de prueba](Artefactos-Prueba-Sprint-3)
 * 📦 [APK](APK-Sprint-3)
 * 🗓️ **Reuniones**
-  * [Semana 7]()
+  * [Semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/cf_ninor1_uniandes_edu_co/IQCAyMMG_PkVQ5X-c3XW62ewAUywfwcCYpMPcCsz0I8upnI)
   * [Semana 8]()
 * 🔄 [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
