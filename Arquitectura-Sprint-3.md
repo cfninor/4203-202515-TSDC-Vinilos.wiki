@@ -6,6 +6,8 @@
 
 ## **Diagrama de Componentes (Versión 3.0):**
 
+<img alt="Sprint 3 - Diagrama de Componentes" src="https://github.com/user-attachments/assets/f3a1d7ea-709d-42d2-9d4e-46115f788411" />
+
 
 ## **Diagrama de Paquetes (Versión 3.0):**
 
