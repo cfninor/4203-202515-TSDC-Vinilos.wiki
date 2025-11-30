@@ -16,7 +16,7 @@ Las optimizaciones mejoran la mantenibilidad, reducen riesgos de bugs silencioso
 
 # 2. Implementación de Buenas Prácticas
 
-(Memoria, ANRs y Accesibilidad)**
+(Memoria, ANRs y Accesibilidad)
 
 Se trabajó sobre tres ejes fundamentales: la correcta gestión de hilos para evitar ANRs, la optimización del consumo de memoria y la mejora integral de la accesibilidad.
 
