@@ -177,6 +177,9 @@ La evidencia de la ejecución de las pruebas se puede detallar en los siguientes
 
 [Vídeo Evidencia Pruebas de Reconocimiento](https://uniandes-my.sharepoint.com/:v:/g/personal/d_beltran_uniandes_edu_co/IQCqGCj56uJ5SIMREVCzjF1CARQBSM8-iQWFUu78wJbyOqs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=JbfUSs)
 
+
+[Informe de Accesibilidad - Accessibility Scanner](https://github.com/cfninor/4203-202515-TSDC-Vinilos/wiki/Informe-de-Revisión-de-Accesibilidad)
+
 ---
 
 ## 4. Conclusión
