@@ -43,7 +43,50 @@ La estrategia de pruebas se implementó siguiendo la matriz TNT (Técnicas, Nive
 - Objetivo: Re-ejecutar la suite completa para detectar errores introducidos por nuevas funcionalidades.
 - Implementación: Los 26 tests que ahora componen la suite de `androidTest` (incluyendo los existentes y los nuevos para el Sprint 3) forman el conjunto de pruebas de regresión. Al ejecutar toda la suite (por ejemplo, con el comando `./gradlew connectedAndroidTest`), se verifica que las nuevas funcionalidades de HU06-HU08 no han roto los flujos existentes de HU01-HU05, asegurando la estabilidad del MVP.
 
-### 2.5. Pruebas No Funcionales (Desempeño y Accesibilidad)
+### 2.5. Pruebas de Reconocimiento y Aleatorias (Monkey)
+
+- Objetivo: Ejecutar pruebas aleatorias y de exploración sistemática para detectar defectos no cubiertos por los casos de prueba dirigidos.
+
+- Implementación
+
+Esta parte de la estrategia se compone de dos técnicas complementarias:
+
+#### 2.5.1. Pruebas de Reconocimiento (Exploratorias)
+
+De forma manual, se realizó una exploración sistemática de las nuevas pantallas:
+
+- Detalle de Coleccionista  
+- Crear Álbum  
+- Añadir Track  
+
+El objetivo fue intentar **romper** la aplicación con flujos no evidentes:
+
+- Introducir datos inválidos o inesperados en los formularios  
+  (fechas futuras, URLs malformadas, texto excesivamente largo).
+- Rotar la pantalla en mitad de un proceso (por ejemplo, llenando un formulario)  
+  para verificar la correcta gestión del estado.
+- Navegar rápidamente entre pantallas para provocar condiciones de carrera.
+
+#### 2.5.2. Pruebas Aleatorias (Monkey)
+
+Se utilizó la herramienta de línea de comandos **UI/Application Exerciser Monkey** de Android para someter a la aplicación a una secuencia de eventos de usuario pseudo-aleatorios.  
+Esta técnica es excelente para pruebas de **estrés** y para encontrar fallos de **estabilidad**.
+
+#### Comando ejecutado (Shell Script)
+
+    adb shell monkey -p com.example.appvinilos -v 1000
+
+#### Análisis
+
+Este comando envía **1000 eventos aleatorios** (clics, toques, gestos) a la aplicación.  
+Durante y después de su ejecución, se monitorea el **Logcat** en busca de:
+
+- *Crashes* (como `NullPointerException`).
+- Diálogos de **"La aplicación no responde" (ANR)**.
+
+Estas pruebas son fundamentales para garantizar la **robustez general** de la aplicación.
+
+### 2.6. Pruebas No Funcionales (Desempeño y Accesibilidad)
 
 - Objetivo: Evaluar el desempeño (CPU, memoria) y la accesibilidad básica.
 - Implementación (Fuera de Espresso):
