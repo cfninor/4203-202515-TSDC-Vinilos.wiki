@@ -6,6 +6,8 @@ Los bugs detallados al momento de la ejecución de la estrategia de pruebas fuer
 
 ## Bug 1: El botón "Guardar Álbum" no se habilita al llenar los campos obligatorios
 
+https://github.com/cfninor/4203-202515-TSDC-Vinilos/issues/90
+
 **Título:** El botón "Guardar Álbum" no se habilita al llenar los campos obligatorios.
 
 **Descripción:**  
@@ -23,6 +25,8 @@ Según el criterio de aceptación de la **HU07**, el botón para crear un álbum
 ---
 
 ## Bug 2: La aplicación no regresa a la lista de álbumes después de una creación exitosa
+
+https://github.com/cfninor/4203-202515-TSDC-Vinilos/issues/91
 
 **Título:** La aplicación no regresa a la lista de álbumes después de una creación exitosa.
 
