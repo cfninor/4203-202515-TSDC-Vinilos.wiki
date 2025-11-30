@@ -22,7 +22,7 @@
 * 🧱 [Arquitectura](Arquitectura-Sprint-2)
 * 🧪 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/d_beltran_uniandes_edu_co/IQB1d_mNI2YBRJ1la3Ulqk-EAaJa8IMXSt0pamo4srfq2xs?e=xEDD5l)
 * 📋 [Artefactos de prueba](Artefactos-Prueba-Sprint-2)
-* 🎯 [Artefactos de performance](Artefactos-Performance-Sprint-2)
+* 🎯 [Artefactos de performance](https://github.com/cfninor/4203-202515-TSDC-Vinilos/wiki/Artefactos-performance-S3)
 * 📦 [APK](https://uniandes-my.sharepoint.com/:u:/g/personal/v_camacho_uniandes_edu_co/IQA39jsczY4yS4z_S9u3gbhZAZN2L9Tzea6guiKWO8Ymn3Y?e=mFnh6c)
 * 🗓️ **Reuniones**
   * [Semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/cf_ninor1_uniandes_edu_co/Ec_jEMx1ApRImCAs6loLoygBVlXRkvUxDCBgSjaOfly1lg)
