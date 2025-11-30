@@ -33,6 +33,7 @@
 #### 🧩 Sprint 3
 * ✅ [HU Implementadas](HU-Implementadas-Sprint-3)
 * 🧱 [Arquitectura](Arquitectura-Sprint-3)
+* 🎯 [Artefactos de performance](Artefactos-Performance-Sprint-3)
 * 🧪 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/d_beltran_uniandes_edu_co/IQBMAbBDSNpVR7uMNF390NtfAbeugbMRluLWx9ckp01Umto?e=1TwOwf)
 * 📋 [Artefactos de prueba](Artefactos-Prueba-Sprint-3)
 * 📋 [Issues Reportados](Issues-Reportados)
