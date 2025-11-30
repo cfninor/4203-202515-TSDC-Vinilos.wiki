@@ -171,8 +171,11 @@ Durante la implementación, las pruebas de Espresso actuaron como una herramient
 
 ## 5. Evidencias
 
-La evidencia de la ejecución de las pruebas se puede detallar en el siguiente vídeo:
+La evidencia de la ejecución de las pruebas se puede detallar en los siguientes vídeos:
+
 [Vídeo Evidencia de Suite de Pruebas](https://uniandes-my.sharepoint.com/:v:/g/personal/d_beltran_uniandes_edu_co/IQAeRV2j_nwpSI5SJpQELrHGAdh5_xdrgHUS-ff25gLqBhE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=eP27Bq)
+
+[Vídeo Evidencia Pruebas de Reconocimiento](https://uniandes-my.sharepoint.com/:v:/g/personal/d_beltran_uniandes_edu_co/IQCqGCj56uJ5SIMREVCzjF1CARQBSM8-iQWFUu78wJbyOqs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=JbfUSs)
 
 ---
 
