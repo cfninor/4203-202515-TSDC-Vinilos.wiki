@@ -35,6 +35,7 @@
 * 🧱 [Arquitectura](Arquitectura-Sprint-3)
 * 🧪 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/d_beltran_uniandes_edu_co/IQBMAbBDSNpVR7uMNF390NtfAbeugbMRluLWx9ckp01Umto?e=1TwOwf)
 * 📋 [Artefactos de prueba](Artefactos-Prueba-Sprint-3)
+* 📋 [Issues Reportados](Issues-Reportados)
 * 📦 [APK](https://uniandes-my.sharepoint.com/:u:/g/personal/d_beltran_uniandes_edu_co/IQDk0nENhNkSRJQwbs1E2QwIAVXTCrxvcHBlYAsksf_IS0A?e=LdtJFG)
 * 🗓️ **Reuniones**
   * [Semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/cf_ninor1_uniandes_edu_co/IQCAyMMG_PkVQ5X-c3XW62ewAUywfwcCYpMPcCsz0I8upnI)
