@@ -34,7 +34,7 @@
 * ✅ [HU Implementadas](HU-Implementadas-Sprint-3)
 * 🧱 [Arquitectura](Arquitectura-Sprint-3)
 * 🎯 [Artefactos de performance](Artefactos-Performance-Sprint-3)
-* 🧪 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/d_beltran_uniandes_edu_co/IQBMAbBDSNpVR7uMNF390NtfAbeugbMRluLWx9ckp01Umto?e=1TwOwf)
+* 🧪 [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/d_beltran_uniandes_edu_co/IQAw9nxk1POoR6v7-mEvhLEXAXXp17pavBZct8pvi3kQ4Gk?e=u4yhot)
 * 📋 [Artefactos de prueba](Artefactos-Prueba-Sprint-3)
 * 📋 [Issues Reportados](Issues-Reportados)
 * 📦 [APK](https://uniandes-my.sharepoint.com/:u:/g/personal/d_beltran_uniandes_edu_co/IQDk0nENhNkSRJQwbs1E2QwIAVXTCrxvcHBlYAsksf_IS0A?e=LdtJFG)
